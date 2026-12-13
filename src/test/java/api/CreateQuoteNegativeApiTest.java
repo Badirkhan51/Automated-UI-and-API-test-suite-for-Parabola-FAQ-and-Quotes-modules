@@ -12,9 +12,13 @@ public class CreateQuoteNegativeApiTest {
 
     private static final String BASE_URL = "https://test.parabola.az";
     private static final String QUOTES_ENDPOINT = "/parabola/quotes";
-    private static final String BEARER_TOKEN = "61bd6934237aae3e61358902f72ee2510e9983beb8a4b511e239377840a18980";
+    private static final String BEARER_TOKEN = "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiI0MiIsImlhdCI6MTc5NzE4NjcxNSwiZXhwIjoxNzk3MTkzOTE1LCJyb2xlIjoiQURNSU4iLCJhdiI6MTEsImdyYWRlIjoxMSwicmVnaXN0ZXJlZEF0IjoxNzk2NTc2NDA1MjY4LCJlbWFpbCI6InZhZmEuaXNnYW5kYXJAbWFpbC5ydSJ9.NlMjfTR_b9MDJv7vRzfLLAMSjICsP5Yf_Z-tycY-TkQ";
 
-    @Test
+    private HttpClient client() {
+        return HttpClient.newHttpClient();
+    }
+
+    @Test(groups = {"api", "quotes", "negative"})
     public void createQuoteWithBlankFieldsShouldReturn400AndValidationErrors() throws Exception {
         String blankPayload = """
                 {
@@ -25,7 +29,6 @@ public class CreateQuoteNegativeApiTest {
                 }
                 """;
 
-        HttpClient client = HttpClient.newHttpClient();
         HttpRequest request = HttpRequest.newBuilder()
                 .uri(URI.create(BASE_URL + QUOTES_ENDPOINT))
                 .header("Authorization", "Bearer " + BEARER_TOKEN)
@@ -34,7 +37,7 @@ public class CreateQuoteNegativeApiTest {
                 .POST(HttpRequest.BodyPublishers.ofString(blankPayload))
                 .build();
 
-        HttpResponse<String> response = client.send(request, HttpResponse.BodyHandlers.ofString());
+        HttpResponse<String> response = client().send(request, HttpResponse.BodyHandlers.ofString());
 
         Assert.assertEquals(
                 response.statusCode(),
@@ -54,7 +57,7 @@ public class CreateQuoteNegativeApiTest {
         );
     }
 
-    @Test
+    @Test(groups = {"api", "quotes", "negative"})
     public void createQuoteWithoutTokenShouldReturn401Or403() throws Exception {
         String payload = """
                 {
@@ -65,7 +68,6 @@ public class CreateQuoteNegativeApiTest {
                 }
                 """;
 
-        HttpClient client = HttpClient.newHttpClient();
         HttpRequest request = HttpRequest.newBuilder()
                 .uri(URI.create(BASE_URL + QUOTES_ENDPOINT))
                 .header("Content-Type", "application/json")
@@ -73,7 +75,7 @@ public class CreateQuoteNegativeApiTest {
                 .POST(HttpRequest.BodyPublishers.ofString(payload))
                 .build();
 
-        HttpResponse<String> response = client.send(request, HttpResponse.BodyHandlers.ofString());
+        HttpResponse<String> response = client().send(request, HttpResponse.BodyHandlers.ofString());
         int statusCode = response.statusCode();
 
         Assert.assertTrue(
