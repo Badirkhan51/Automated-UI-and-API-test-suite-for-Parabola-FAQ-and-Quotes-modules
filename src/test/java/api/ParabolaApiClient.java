@@ -12,13 +12,20 @@ import java.util.Map;
 public class ParabolaApiClient {
 
     private static final String BASE_URL = "https://test.parabola.az";
-    private static final String QUOTES_PATH = "/api/quotes";
-    private static final String FAQ_PATH = "/api/faqs";
+    private static final String QUOTES_PATH = "/parabola/quotes";
+    private static final String FAQS_LIST_PATH = "/parabola/faqs";
+    private static final String FAQ_ITEM_PATH = "/parabola/faq";
 
     private String authToken;
 
     public ParabolaApiClient() {
         RestAssured.baseURI = BASE_URL;
+        RestAssured.enableLoggingOfRequestAndResponseIfValidationFails();
+    }
+
+    public ParabolaApiClient(String authToken) {
+        this();
+        this.authToken = authToken;
     }
 
     public void setAuthToken(String authToken) {
@@ -27,6 +34,10 @@ public class ParabolaApiClient {
 
     public void clearAuthToken() {
         this.authToken = null;
+    }
+
+    public String getAuthToken() {
+        return this.authToken;
     }
 
     private RequestSpecification baseRequest() {
@@ -40,11 +51,13 @@ public class ParabolaApiClient {
         return spec;
     }
 
+    // --- QUOTES ---
+
     public Response getQuotes() {
         return baseRequest().when().get(QUOTES_PATH);
     }
 
-    public Response getQuoteById(String id) {
+    public Response getQuoteById(Object id) {
         return baseRequest().when().get(QUOTES_PATH + "/" + id);
     }
 
@@ -52,7 +65,6 @@ public class ParabolaApiClient {
         Map<String, Object> body = new HashMap<>();
         if (text != null) {
             body.put("quote", text);
-            body.put("text", text);
         }
         if (author != null) {
             body.put("author", author);
@@ -60,11 +72,14 @@ public class ParabolaApiClient {
         return baseRequest().body(body).when().post(QUOTES_PATH);
     }
 
-    public Response updateQuote(String id, String text, String author) {
+    public Response createQuoteWithPayload(Map<String, Object> payload) {
+        return baseRequest().body(payload).when().post(QUOTES_PATH);
+    }
+
+    public Response updateQuote(Object id, String text, String author) {
         Map<String, Object> body = new HashMap<>();
         if (text != null) {
             body.put("quote", text);
-            body.put("text", text);
         }
         if (author != null) {
             body.put("author", author);
@@ -72,15 +87,29 @@ public class ParabolaApiClient {
         return baseRequest().body(body).when().put(QUOTES_PATH + "/" + id);
     }
 
-    public Response deleteQuote(String id) {
+    public Response deleteQuote(Object id) {
         return baseRequest().when().delete(QUOTES_PATH + "/" + id);
     }
 
+    // --- FAQ ---
+
+    public Response getFaqsFromListEndpoint() {
+        return baseRequest().when().get(FAQS_LIST_PATH);
+    }
+
     public Response getFaqs() {
-        return baseRequest().when().get(FAQ_PATH);
+        return baseRequest().when().get(FAQ_ITEM_PATH);
+    }
+
+    public Response getFaqById(Object id) {
+        return baseRequest().when().get(FAQ_ITEM_PATH + "/" + id);
     }
 
     public Response createFaq(String question, String answer) {
+        return createFaq(question, answer, 99, true);
+    }
+
+    public Response createFaq(String question, String answer, Integer displayOrder, Boolean active) {
         Map<String, Object> body = new HashMap<>();
         if (question != null) {
             body.put("question", question);
@@ -88,10 +117,37 @@ public class ParabolaApiClient {
         if (answer != null) {
             body.put("answer", answer);
         }
-        return baseRequest().body(body).when().post(FAQ_PATH);
+        if (displayOrder != null) {
+            body.put("displayOrder", displayOrder);
+        }
+        if (active != null) {
+            body.put("active", active);
+        }
+        return baseRequest().body(body).when().post(FAQ_ITEM_PATH);
     }
 
-    public Response deleteFaq(String id) {
-        return baseRequest().when().delete(FAQ_PATH + "/" + id);
+    public Response createFaqWithPayload(Map<String, Object> payload) {
+        return baseRequest().body(payload).when().post(FAQ_ITEM_PATH);
+    }
+
+    public Response updateFaq(Object id, String question, String answer, Integer displayOrder, Boolean active) {
+        Map<String, Object> body = new HashMap<>();
+        if (question != null) {
+            body.put("question", question);
+        }
+        if (answer != null) {
+            body.put("answer", answer);
+        }
+        if (displayOrder != null) {
+            body.put("displayOrder", displayOrder);
+        }
+        if (active != null) {
+            body.put("active", active);
+        }
+        return baseRequest().body(body).when().put(FAQ_ITEM_PATH + "/" + id);
+    }
+
+    public Response deleteFaq(Object id) {
+        return baseRequest().when().delete(FAQ_ITEM_PATH + "/" + id);
     }
 }

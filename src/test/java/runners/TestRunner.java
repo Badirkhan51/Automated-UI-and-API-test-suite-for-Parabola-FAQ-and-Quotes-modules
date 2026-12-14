@@ -6,14 +6,17 @@ import org.testng.annotations.DataProvider;
 
 @CucumberOptions(
         features = "src/test/resources/features",
-        glue = {"stepdefs", "hooks"},
-        tags = "@Quotes or @FAQ or @API",
-        plugin = {"pretty", "html:target/cucumber-report.html"}
+        glue = {"stepdefs"},
+        plugin = {
+                "pretty",
+                "html:target/cucumber-reports/test-runner-report.html",
+                "json:target/cucumber-reports/test-runner-report.json"
+        }
 )
 public class TestRunner extends AbstractTestNGCucumberTests {
 
     @Override
-    @DataProvider(parallel = true)
+    @DataProvider(parallel = false)
     public Object[][] scenarios() {
         return super.scenarios();
     }

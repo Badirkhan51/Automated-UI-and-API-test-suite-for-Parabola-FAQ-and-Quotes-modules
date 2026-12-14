@@ -1,0 +1,373 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="9b386b08-2fcf-4a9a-88a1-49521a331b4f" name="Changes" comment="İnitial">
+      <change afterPath="$PROJECT_DIR$/docs/screenshots/10.Parabola_Hybrid_BDD_Parallel_Execution_Passed.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/screenshots/11.faqSectionVisibleOnHomePageWithoutLogin.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/screenshots/9.FaqAndQuotesUiTest.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/base/BaseHybridTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/listeners/TestLogListener.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/runners/CucumberTestRunner.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/runners/HybridCucumberRunner.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/tests/AdditionalUiTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/ui/FaqAndQuotesUiTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/ui/QuoteAuthorLengthUiTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/ui/QuoteEmptyStateUiTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/ui/UiSteps.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/utilities/DriverManager.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/utilities/ExecutionLogger.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/resources/features/parabola_hybrid.feature" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/resources/features/ui_scenarios.feature" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/resources/log4j2.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/testng.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/testng.xml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/testng.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/QuoteCreationValidationTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/QuoteCreationValidationTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/api/CreateFaqApiTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/api/CreateFaqApiTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/api/DeleteFaqApiTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/api/DeleteFaqApiTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/api/GetFaqsApiTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/api/GetFaqsApiTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/api/ParabolaApiClient.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/api/ParabolaApiClient.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/api/UpdateFaqApiTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/api/UpdateFaqApiTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/api/UpdateQuoteApiTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/api/UpdateQuoteApiTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/runners/TestRunner.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/runners/TestRunner.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/tests/BaseTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/tests/BaseTest.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ChangesViewManager">
+    <option name="groupingKeys">
+      <option value="directory" />
+      <option value="module" />
+      <option value="repository" />
+    </option>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="JavaScript File" />
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="main" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.017217267435572" />
+      <entry key="MS500" value="1.443805668634749" />
+      <entry key="S2" value="1.8162030461509016" />
+      <entry key="S5" value="1.921975296137493" />
+      <entry key="S10" value="1.9601954468427212" />
+      <entry key="S30" value="1.9865517714899659" />
+      <entry key="S60" value="1.9932531255878159" />
+      <entry key="M2" value="1.9966208534783005" />
+      <entry key="M5" value="1.9986469686844623" />
+      <entry key="M10" value="1.999325199537808" />
+      <entry key="M15" value="1.9997045590534661" />
+      <entry key="M30" value="2.0122564293867042" />
+      <entry key="H1" value="2.113126436595094" />
+      <entry key="H2" value="2.390707834919042" />
+      <entry key="H4" value="2.9546032405967635" />
+      <entry key="D1" value="12.517510216693838" />
+      <entry key="W1" value="31.150029978539145" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9816700093944818" />
+      <entry key="MS500" value="1.428971615205567" />
+      <entry key="S2" value="1.8108025829696217" />
+      <entry key="S5" value="1.9196223175529983" />
+      <entry key="S10" value="1.9589840992111058" />
+      <entry key="S30" value="1.986139973713163" />
+      <entry key="S60" value="1.993046207560853" />
+      <entry key="M2" value="1.996517138371304" />
+      <entry key="M5" value="1.9986054210109945" />
+      <entry key="M10" value="1.999304415235576" />
+      <entry key="M15" value="1.9996906910876169" />
+      <entry key="M30" value="2.012249114565803" />
+      <entry key="H1" value="2.1131212468225757" />
+      <entry key="H2" value="2.3907034628365667" />
+      <entry key="H4" value="2.9545998594932823" />
+      <entry key="D1" value="12.517499879127996" />
+      <entry key="W1" value="31.1500256430552" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3KSbisRY5VMK09xTyZTwgXYJrYi" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.App.executor": "Run",
+    "Cucumber Java.All Features in: test.executor": "Run",
+    "Cucumber Java.Feature: quotes_ui.executor": "Run",
+    "Cucumber Java.Scenario: Create a new quote via POST API request.executor": "Run",
+    "Cucumber Java.Scenario: Delete an FAQ item via DELETE API request.executor": "Run",
+    "Cucumber Java.Scenario: Get list of quotes via API.executor": "Run",
+    "Cucumber Java.Scenario: Validate API response status for various payloads.executor": "Run",
+    "Maven. [org.apache.maven.plugins:maven-archetype-plugin:RELEASE:generate].executor": "Run",
+    "Maven.parabola-test-framework [org.apache.maven.plugins:maven-compiler-plugin:3.13.0:compile].executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "TestNG./Users/vafa/Desktop/parabola-test-framework/src/main/resources/testng.xml.executor": "Run",
+    "TestNG./Users/vafa/Desktop/parabola-test-framework/testng.xml.executor": "Run",
+    "TestNG.Ac014QuoteAuthorLengthUiTest.executor": "Run",
+    "TestNG.AdditionalUiTests (1).executor": "Run",
+    "TestNG.AdditionalUiTests (2).executor": "Run",
+    "TestNG.AdditionalUiTests.executor": "Run",
+    "TestNG.AdditionalUiTests.tc24_faqDeleteConfirmAndCancel.executor": "Run",
+    "TestNG.AdditionalUiTests.tc25_faqSectionVisibleOnHomePageWithoutLogin.executor": "Run",
+    "TestNG.CreateFaqApiTest.createFaqWithoutTokenShouldReturn401Or403.executor": "Run",
+    "TestNG.CreateFaqApiTest.executor": "Run",
+    "TestNG.CreateQuoteApiTest.createQuoteWithoutTokenShouldReturn401Or403.executor": "Run",
+    "TestNG.CreateQuoteApiTest.executor": "Run",
+    "TestNG.CreateQuoteNegativeApiTest.createQuoteWithBlankFieldsShouldReturn400AndValidationErrors.executor": "Run",
+    "TestNG.CreateQuoteNegativeApiTest.createQuoteWithoutTokenShouldReturn401Or403 (1).executor": "Run",
+    "TestNG.CreateQuoteNegativeApiTest.createQuoteWithoutTokenShouldReturn401Or403.executor": "Run",
+    "TestNG.CreateQuoteNegativeApiTest.executor": "Run",
+    "TestNG.CucumberTestRunner.executor": "Run",
+    "TestNG.DeleteFaqApiTest.deleteFaqWithInvalidTokenShouldReturn401Or403.executor": "Run",
+    "TestNG.DeleteFaqApiTest.executor": "Run",
+    "TestNG.DeleteQuoteApiTest.deleteQuoteWithInvalidTokenShouldReturn401Or403.executor": "Run",
+    "TestNG.DeleteQuoteApiTest.executor": "Run",
+    "TestNG.FaqAndQuotesUiTest (1).executor": "Run",
+    "TestNG.FaqAndQuotesUiTest.executor": "Run",
+    "TestNG.GetFaqsApiTest.executor": "Run",
+    "TestNG.GetFaqsApiTest.getFaqsWithInvalidTokenShouldReturn401Or403.executor": "Run",
+    "TestNG.GetQuotesApiTest.executor": "Run",
+    "TestNG.GetQuotesApiTest.getAllQuotesShouldReturn200AndNonEmptyBody.executor": "Run",
+    "TestNG.GetQuotesApiTest.getQuotesWithoutTokenShouldNotReturn200.executor": "Run",
+    "TestNG.GetQuotesApiTest.getQuotesWithoutTokenShouldReturn401Or403.executor": "Run",
+    "TestNG.HomePageTest.executor": "Run",
+    "TestNG.HomePageTest.verifyHomePageOpens.executor": "Run",
+    "TestNG.ParabolaLoginUiTest (1).executor": "Run",
+    "TestNG.ParabolaLoginUiTest (2).executor": "Run",
+    "TestNG.ParabolaLoginUiTest (3).executor": "Run",
+    "TestNG.ParabolaLoginUiTest.executor": "Run",
+    "TestNG.ParabolaLoginUiTest.openSiteShouldLoadParabola.executor": "Run",
+    "TestNG.QuoteAuthorLengthUiTest (1).executor": "Run",
+    "TestNG.QuoteAuthorLengthUiTest (2).executor": "Run",
+    "TestNG.QuoteAuthorLengthUiTest (3).executor": "Run",
+    "TestNG.QuoteAuthorLengthUiTest (4).executor": "Run",
+    "TestNG.QuoteAuthorLengthUiTest (5).executor": "Run",
+    "TestNG.QuoteAuthorLengthUiTest.executor": "Run",
+    "TestNG.QuoteCreationValidationTest (1).executor": "Run",
+    "TestNG.QuoteCreationValidationTest (2).executor": "Run",
+    "TestNG.QuoteCreationValidationTest (3).executor": "Run",
+    "TestNG.QuoteCreationValidationTest.executor": "Run",
+    "TestNG.QuoteCreationValidationTest.verifyInvalidOrBlankQuoteNotCreated.executor": "Run",
+    "TestNG.QuoteEmptyStateUiTest (1).executor": "Run",
+    "TestNG.QuoteEmptyStateUiTest (2).executor": "Run",
+    "TestNG.QuoteEmptyStateUiTest (3).executor": "Run",
+    "TestNG.QuoteEmptyStateUiTest (4).executor": "Run",
+    "TestNG.QuoteEmptyStateUiTest.executor": "Run",
+    "TestNG.QuotesCrudApiTest (1).executor": "Run",
+    "TestNG.QuotesCrudApiTest.createQuoteWithInvalidJsonShouldReturn400Or415.executor": "Run",
+    "TestNG.QuotesCrudApiTest.executor": "Run",
+    "TestNG.QuotesNavigationTest.executor": "Run",
+    "TestNG.QuotesNavigationTest.verifyQuotesMenuOpensQuotesPage.executor": "Run",
+    "TestNG.TestRunner.executor": "Run",
+    "TestNG.UpdateFaqApiTest.executor": "Run",
+    "TestNG.UpdateFaqApiTest.updateFaqWithoutTokenShouldReturn401Or403.executor": "Run",
+    "TestNG.UpdateQuoteApiTest.executor": "Run",
+    "TestNG.UpdateQuoteApiTest.updateQuoteWithoutTokenShouldReturn401Or403.executor": "Run",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/Users/vafa/Desktop/parabola-test-framework/docs/screenshots",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/docs/screenshots" />
+      <recent name="$PROJECT_DIR$/Screenshots" />
+    </key>
+  </component>
+  <component name="RunManager" selected="TestNG./Users/vafa/Desktop/parabola-test-framework/testng.xml">
+    <configuration name="AdditionalUiTests (1)" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="parabola-test-framework" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="tests.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="tests" />
+      <option name="MAIN_CLASS_NAME" value="tests.AdditionalUiTests" />
+      <option name="TEST_OBJECT" value="CLASS" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="AdditionalUiTests (2)" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="parabola-test-framework" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="tests.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="tests" />
+      <option name="MAIN_CLASS_NAME" value="tests.AdditionalUiTests" />
+      <option name="TEST_OBJECT" value="CLASS" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="AdditionalUiTests.tc24_faqDeleteConfirmAndCancel" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="parabola-test-framework" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="tests.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="tests" />
+      <option name="MAIN_CLASS_NAME" value="tests.AdditionalUiTests" />
+      <option name="METHOD_NAME" value="tc24_faqDeleteConfirmAndCancel" />
+      <option name="TEST_OBJECT" value="METHOD" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="CucumberTestRunner" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="parabola-test-framework" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="runners.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="runners" />
+      <option name="MAIN_CLASS_NAME" value="runners.CucumberTestRunner" />
+      <option name="TEST_OBJECT" value="CLASS" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="/Users/vafa/Desktop/parabola-test-framework/testng.xml" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="parabola-test-framework" />
+      <option name="SUITE_NAME" value="$PROJECT_DIR$/testng.xml" />
+      <option name="TEST_OBJECT" value="SUITE" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="TestNG./Users/vafa/Desktop/parabola-test-framework/testng.xml" />
+        <item itemvalue="TestNG.CucumberTestRunner" />
+        <item itemvalue="TestNG.AdditionalUiTests (1)" />
+        <item itemvalue="TestNG.AdditionalUiTests.tc24_faqDeleteConfirmAndCancel" />
+        <item itemvalue="TestNG.AdditionalUiTests (2)" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-37e91769500f-intellij.indexing.shared.core-IU-261.25134.95" />
+        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-IU-261.25134.95" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="9b386b08-2fcf-4a9a-88a1-49521a331b4f" name="Changes" comment="" />
+      <created>1791554052676</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1791554052676</updated>
+    </task>
+    <task id="LOCAL-00001" summary="İnitial">
+      <option name="closed" value="true" />
+      <created>1797004775355</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1797004775355</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <option name="CHECK_CODE_SMELLS_BEFORE_PROJECT_COMMIT" value="false" />
+    <option name="CHECK_NEW_TODO" value="false" />
+    <MESSAGE value="İnitial" />
+    <option name="LAST_COMMIT_MESSAGE" value="İnitial" />
+  </component>
+</project>

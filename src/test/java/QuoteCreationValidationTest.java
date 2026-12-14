@@ -1,6 +1,7 @@
 package tests;
 
 import org.openqa.selenium.By;
+import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.chrome.ChromeDriver;
@@ -23,22 +24,20 @@ public class QuoteCreationValidationTest {
     public static WebDriver driver;
     private WebDriverWait wait;
 
-    private static final String LOGIN_URL = "https://test.parabola.az/admin?section=quotes";
+    private static final String QUOTES_URL = "https://test.parabola.az/admin?section=quotes";
     private static final String ADMIN_EMAIL = "Vafa.isgandar@mail.ru";
-    // Şifrəni aşağıdakı sətrə özün yaz (push etməzdən əvvəl açıq qalmadığından əmin ol):
     private static final String ADMIN_PASSWORD = "987654321Vit*";
 
     @BeforeMethod
     public void setUp() {
         driver = new ChromeDriver();
         driver.manage().window().maximize();
-        wait = new WebDriverWait(driver, Duration.ofSeconds(10));
+        wait = new WebDriverWait(driver, Duration.ofSeconds(15));
 
-        loginAsAdmin();
-        openQuotesPage();
+        openQuotesPageWithLogin();
     }
 
-    @AfterMethod
+    @AfterMethod(alwaysRun = true)
     public void tearDown() {
         if (driver != null) {
             driver.quit();
@@ -59,47 +58,53 @@ public class QuoteCreationValidationTest {
 
     @Test(dataProvider = "invalidQuoteInputs")
     public void verifyInvalidOrBlankQuoteNotCreated(String quoteText, String authorText, String caseDescription) {
-        // Sitatlar cədvəlinin/siyahısının yüklənməsini gözlə və ilkin sayı götür
-        waitForQuotesLoaded();
-        int initialCount = getQuotesCount();
+        waitForQuotesSectionReady();
+        int initialCount = getQuotesRowCount();
 
-        // 1. "Yeni sitat" düyməsinə klik et
+        // 1. #quotes daxilində "+ Yeni sitat" düyməsinə klik et
         WebElement newQuoteButton = wait.until(
                 ExpectedConditions.elementToBeClickable(
-                        By.xpath("//button[contains(.,'Yeni sitat')] | //a[contains(.,'Yeni sitat')]")
+                        By.xpath("//section[@id='quotes']//button[contains(@class,'_createBtn') or contains(.,'Yeni sitat')]")
                 )
         );
         newQuoteButton.click();
 
-        // Modal pəncərənin açılmasını gözlə
+        // 2. Modal pəncərənin açılmasını gözlə
         WebElement dialog = wait.until(
-                ExpectedConditions.visibilityOfElementLocated(
-                        By.xpath("//div[@role='dialog']")
-                )
+                ExpectedConditions.visibilityOfElementLocated(By.xpath("//div[@role='dialog']"))
         );
 
-        // 2. "SİTAT MƏTNİ *" sahəsi (id="quote-text")
+        // 3. "SİTAT MƏTNİ *" sahəsi
         WebElement quoteTextInput = wait.until(
-                ExpectedConditions.visibilityOfElementLocated(By.id("quote-text"))
+                ExpectedConditions.visibilityOf(dialog.findElement(By.id("quote-text")))
         );
         quoteTextInput.clear();
-        quoteTextInput.sendKeys(quoteText);
+        if (!quoteText.isEmpty()) {
+            quoteTextInput.sendKeys(quoteText);
+        }
 
-        // 3. "MÜƏLLİF (DAHİ) *" sahəsi (placeholder="Məs: Heydər Əliyev")
-        WebElement authorInput = dialog.findElement(
-                By.xpath(".//input[@placeholder='Məs: Heydər Əliyev'] | .//input[contains(@placeholder,'Heydər Əliyev')] | .//input[@type='text'][last()]")
+        // 4. "MÜƏLLİF (DAHİ) *" sahəsi
+        WebElement authorInput = wait.until(
+                ExpectedConditions.visibilityOf(
+                        dialog.findElement(By.xpath(".//input[@placeholder='Məs: Heydər Əliyev'] | .//input[contains(@placeholder,'Heydər Əliyev')]"))
+                )
         );
         authorInput.clear();
-        authorInput.sendKeys(authorText);
+        if (!authorText.isEmpty()) {
+            authorInput.sendKeys(authorText);
+        }
 
-        // 4. "Yarad" düyməsinə klik et
-        WebElement createButton = dialog.findElement(
-                By.xpath(".//button[normalize-space()='Yarad' or contains(.,'Yarad')]")
+        // 5. "Yarad" düyməsinə klik et
+        WebElement createButton = wait.until(
+                ExpectedConditions.elementToBeClickable(
+                        dialog.findElement(By.xpath(".//button[normalize-space()='Yarad' or contains(normalize-space(.),'Yarad')]"))
+                )
         );
         createButton.click();
 
-        // 5. Yeni sitatın yaranmadığını yoxla
-        int afterCount = getQuotesCount();
+        // 6. Siyahının yenilənməsini gözlə və sayın dəyişmədiyini yoxla
+        waitForQuotesSectionReady();
+        int afterCount = getQuotesRowCount();
         Assert.assertEquals(
                 afterCount,
                 initialCount,
@@ -107,76 +112,67 @@ public class QuoteCreationValidationTest {
         );
 
         if (!quoteText.trim().isEmpty()) {
+            String bodyText = driver.findElement(By.tagName("body")).getText();
             Assert.assertFalse(
-                    driver.getPageSource().contains(quoteText.trim()),
+                    bodyText.contains(quoteText.trim()),
                     "Boşluq/etibarsız mətn səhifədə göründü (" + caseDescription + ")"
             );
         }
     }
 
-    private void loginAsAdmin() {
-        driver.get(LOGIN_URL);
+    private void openQuotesPageWithLogin() {
+        driver.get(QUOTES_URL);
+        waitForDocumentReady();
 
-        List<WebElement> emailFields = driver.findElements(
-                By.xpath("//input[@type='email' or contains(translate(@name,'EMAIL','email'),'mail') or contains(translate(@placeholder,'MAILPOÇT','mailpoçt'),'mail') or contains(translate(@placeholder,'MAILPOÇT','mailpoçt'),'poçt') or @type='text']")
-        );
-        if (!emailFields.isEmpty()) {
+        List<WebElement> passwordFields = driver.findElements(By.xpath("//input[@type='password']"));
+        if (!passwordFields.isEmpty()) {
+            List<WebElement> emailFields = driver.findElements(
+                    By.xpath("//input[@type='email' or @name='email' or @name='username' or @type='text']")
+            );
+            Assert.assertFalse(emailFields.isEmpty(), "Login üçün e-poçt sahəsi tapılmadı");
+
             WebElement emailInput = wait.until(ExpectedConditions.visibilityOf(emailFields.get(0)));
+            WebElement passwordInput = wait.until(ExpectedConditions.visibilityOf(passwordFields.get(0)));
+
             emailInput.clear();
             emailInput.sendKeys(ADMIN_EMAIL);
 
-            WebElement passwordInput = wait.until(
-                    ExpectedConditions.visibilityOfElementLocated(By.xpath("//input[@type='password']"))
-            );
             passwordInput.clear();
             passwordInput.sendKeys(ADMIN_PASSWORD);
 
             WebElement submitButton = wait.until(
                     ExpectedConditions.elementToBeClickable(
-                            By.xpath("//button[@type='submit' or contains(.,'Daxil') or contains(.,'Giriş') or contains(.,'Login')]")
+                            By.xpath("//button[@type='submit' or contains(.,'Daxil') or contains(.,'Giriş') or contains(.,'Login')] | //input[@type='submit']")
                     )
             );
             submitButton.click();
-        }
-    }
 
-    private void openQuotesPage() {
-        wait.until(ExpectedConditions.visibilityOfElementLocated(By.tagName("body")));
-
-        // Lazım gələrsə menyu/sidebar toggle düyməsini aç
-        List<WebElement> menuToggles = driver.findElements(
-                By.xpath("//button[contains(@aria-label,'menu') or contains(@aria-label,'Menu') or contains(@class,'burger') or contains(@class,'sidebar-toggle')]")
-        );
-        if (!menuToggles.isEmpty() && menuToggles.get(0).isDisplayed()) {
-            try {
-                menuToggles.get(0).click();
-            } catch (Exception ignored) {
-            }
+            wait.until(d -> d.findElements(By.xpath("//input[@type='password']")).isEmpty()
+                    || d.getCurrentUrl().contains("section=quotes"));
         }
 
-        List<WebElement> matches = driver.findElements(
-                By.xpath("//*[contains(translate(normalize-space(.),'SİTATQUOTES','sitatquotes'),'sitat') or contains(translate(normalize-space(.),'SİTATQUOTES','sitatquotes'),'quotes') or contains(@href,'quote')]")
-        );
-
-        if (!matches.isEmpty()) {
-            WebElement quotesMenu = wait.until(ExpectedConditions.elementToBeClickable(matches.get(0)));
-            quotesMenu.click();
-        } else {
-            String baseUrl = LOGIN_URL.endsWith("/") ? LOGIN_URL.substring(0, LOGIN_URL.length() - 1) : LOGIN_URL;
-            driver.get(baseUrl + "/quotes");
+        if (!driver.getCurrentUrl().contains("section=quotes")) {
+            driver.get(QUOTES_URL);
         }
-
-        wait.until(ExpectedConditions.visibilityOfElementLocated(By.tagName("main")));
+        waitForDocumentReady();
     }
 
-    private void waitForQuotesLoaded() {
-        wait.until(d -> !d.findElements(By.xpath("//table//tbody//tr | //div[contains(@class,'quote')]")).isEmpty());
+    private void waitForDocumentReady() {
+        wait.until(d -> "complete".equals(((JavascriptExecutor) d).executeScript("return document.readyState")));
     }
 
-    private int getQuotesCount() {
-        List<WebElement> rows = driver.findElements(
-                By.xpath("//table//tbody//tr | //div[contains(@class,'quote')]")
-        );
+    private void waitForQuotesSectionReady() {
+        wait.until(d -> {
+            String bodyText = d.findElement(By.tagName("body")).getText();
+            return bodyText != null && !bodyText.trim().isEmpty() && !bodyText.contains("Yüklənir");
+        });
+    }
+
+    private int getQuotesRowCount() {
+        List<WebElement> rows = driver.findElements(By.xpath("//section[@id='quotes']//table//tbody//tr"));
+        if (rows.size() == 1 && rows.get(0).getText().contains("Sitat tapılmadı")) {
+            return 0;
+        }
         return rows.size();
     }
 }

@@ -1,0 +1,232 @@
+[2026-12-14 09:51:36.704] [INFO] [Thread-45] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:36.705] [INFO] [Thread-43] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:36.705] [INFO] [Thread-46] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:36.705] [INFO] [Thread-40] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:36.705] [INFO] [Thread-48] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:36.705] [INFO] [Thread-39] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:36.704] [INFO] [Thread-42] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:36.705] [INFO] [Thread-44] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:36.705] [INFO] [Thread-47] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:36.705] [INFO] [Thread-41] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:36.838] [RESULT] [Thread-39] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:36.841] [RESULT] [Thread-48] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:36.844] [RESULT] [Thread-46] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:36.846] [RESULT] [Thread-40] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:36.847] [RESULT] [Thread-47] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:36.849] [INFO] [Thread-47] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:36.844] [INFO] [Thread-39] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:36.861] [RESULT] [Thread-41] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:36.863] [INFO] [Thread-41] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:36.865] [RESULT] [Thread-44] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:36.866] [RESULT] [Thread-45] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:36.866] [INFO] [Thread-44] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:36.867] [INFO] [Thread-45] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:36.868] [INFO] [Thread-48] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:36.870] [RESULT] [Thread-43] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:36.871] [INFO] [Thread-43] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:36.870] [INFO] [Thread-46] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:36.874] [RESULT] [Thread-44] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:36.877] [RESULT] [Thread-42] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:36.878] [INFO] [Thread-44] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:36.874] [INFO] [Thread-40] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:36.875] [RESULT] [Thread-43] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:36.883] [RESULT] [Thread-47] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:36.883] [INFO] [Thread-47] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:36.883] [RESULT] [Thread-39] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:36.885] [INFO] [Thread-39] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:36.890] [RESULT] [Thread-44] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:36.891] [INFO] [Thread-44] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:36.894] [RESULT] [Thread-39] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:36.895] [INFO] [Thread-42] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:36.897] [RESULT] [Thread-48] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:36.898] [INFO] [Thread-43] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:36.898] [RESULT] [Thread-40] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:36.899] [INFO] [Thread-40] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:36.900] [RESULT] [Thread-47] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:36.901] [RESULT] [Thread-45] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:36.902] [RESULT] [Thread-46] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:36.902] [INFO] [Thread-46] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:36.903] [INFO] [Thread-39] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:36.906] [RESULT] [Thread-44] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:36.907] [INFO] [Thread-48] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:36.908] [RESULT] [Thread-42] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:36.909] [RESULT] [Thread-48] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:36.909] [INFO] [Thread-48] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:36.912] [INFO] [Thread-47] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:36.915] [INFO] [Thread-45] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:36.916] [INFO] [Thread-40] Hibrid BDD mühiti hazırlandı.
+[2026-12-14 09:51:36.916] [INFO] [Thread-45] Hibrid BDD mühiti hazırlandı.
+[2026-12-14 09:51:36.917] [INFO] [Thread-40] Ssenari başladıldı: Müəllif adı 200 simvoldan uzun olduqda
+[2026-12-14 09:51:36.919] [INFO] [Thread-46] Hibrid BDD mühiti hazırlandı.
+[2026-12-14 09:51:36.921] [STEP] [Thread-40] Qayda yoxlanıldı: Müəllif adı 200 simvoldan uzun olduqda
+[2026-12-14 09:51:36.917] [INFO] [Thread-44] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:36.919] [INFO] [Thread-42] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:36.921] [INFO] [Thread-46] Ssenari başladıldı: Sual 600 simvoldan uzun olduqda
+[2026-12-14 09:51:36.924] [STEP] [Thread-46] Qayda yoxlanıldı: Sual 600 simvoldan uzun olduqda
+[2026-12-14 09:51:36.925] [ASSERT] [Thread-46] Ssenari [Sual 600 simvoldan uzun olduqda] gözlənilən status: PASSED
+[2026-12-14 09:51:36.926] [RESULT] [Thread-46] Metod: runScenario | Status: PASSED
+[2026-12-14 09:51:36.927] [INFO] [Thread-46] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:36.929] [INFO] [Thread-45] Ssenari başladıldı: Sual və ya cavab yalnız boşluq olduqda
+[2026-12-14 09:51:36.929] [STEP] [Thread-45] Qayda yoxlanıldı: Sual və ya cavab yalnız boşluq olduqda
+[2026-12-14 09:51:36.933] [RESULT] [Thread-39] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:36.934] [ASSERT] [Thread-40] Ssenari [Müəllif adı 200 simvoldan uzun olduqda] gözlənilən status: PASSED
+[2026-12-14 09:51:36.934] [RESULT] [Thread-43] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:36.935] [RESULT] [Thread-40] Metod: runScenario | Status: PASSED
+[2026-12-14 09:51:36.934] [INFO] [Thread-39] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:36.936] [INFO] [Thread-40] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:36.937] [INFO] [Thread-43] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:36.939] [RESULT] [Thread-44] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:36.939] [INFO] [Thread-44] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:36.944] [RESULT] [Thread-41] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:36.944] [INFO] [Thread-41] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:36.954] [ASSERT] [Thread-45] Ssenari [Sual və ya cavab yalnız boşluq olduqda] gözlənilən status: PASSED
+[2026-12-14 09:51:36.954] [RESULT] [Thread-48] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:36.957] [INFO] [Thread-48] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:36.961] [RESULT] [Thread-47] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:36.963] [INFO] [Thread-47] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:36.967] [RESULT] [Thread-40] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:36.968] [INFO] [Thread-40] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:36.978] [RESULT] [Thread-45] Metod: runScenario | Status: PASSED
+[2026-12-14 09:51:36.978] [RESULT] [Thread-42] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:36.983] [RESULT] [Thread-40] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:36.985] [RESULT] [Thread-39] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:36.988] [RESULT] [Thread-43] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:36.991] [RESULT] [Thread-41] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:36.992] [RESULT] [Thread-46] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:36.991] [RESULT] [Thread-48] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:36.992] [RESULT] [Thread-44] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:36.994] [RESULT] [Thread-47] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:47.347] [INFO] [Thread-42] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:47.347] [INFO] [Thread-43] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:47.347] [INFO] [Thread-48] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:47.347] [INFO] [Thread-46] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:47.347] [INFO] [Thread-44] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:47.347] [INFO] [Thread-47] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:47.346] [INFO] [Thread-40] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:47.347] [INFO] [Thread-41] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:47.347] [INFO] [Thread-45] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:47.347] [INFO] [Thread-39] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:47.478] [RESULT] [Thread-42] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:47.478] [RESULT] [Thread-45] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:47.480] [RESULT] [Thread-39] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:47.482] [RESULT] [Thread-46] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:47.483] [RESULT] [Thread-48] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:47.483] [RESULT] [Thread-44] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:47.484] [INFO] [Thread-46] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:47.485] [RESULT] [Thread-40] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:47.484] [RESULT] [Thread-41] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:47.487] [RESULT] [Thread-43] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:47.487] [INFO] [Thread-42] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:47.487] [INFO] [Thread-45] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:47.488] [INFO] [Thread-39] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:47.490] [RESULT] [Thread-47] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:47.491] [INFO] [Thread-44] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:47.492] [INFO] [Thread-48] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:47.494] [RESULT] [Thread-39] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:47.495] [INFO] [Thread-39] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:47.493] [INFO] [Thread-47] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:47.495] [INFO] [Thread-40] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:47.496] [INFO] [Thread-41] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:47.497] [INFO] [Thread-43] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:47.499] [RESULT] [Thread-48] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:47.500] [INFO] [Thread-48] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:47.502] [RESULT] [Thread-46] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:47.505] [RESULT] [Thread-43] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:47.515] [INFO] [Thread-46] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:47.522] [INFO] [Thread-43] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:47.522] [RESULT] [Thread-42] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:47.523] [INFO] [Thread-42] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:47.525] [RESULT] [Thread-48] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:47.526] [INFO] [Thread-48] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:47.533] [RESULT] [Thread-40] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:47.534] [INFO] [Thread-40] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:47.538] [RESULT] [Thread-41] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:47.540] [INFO] [Thread-41] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:47.542] [RESULT] [Thread-47] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:47.545] [INFO] [Thread-47] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:47.545] [INFO] [Thread-41] Hibrid BDD mühiti hazırlandı.
+[2026-12-14 09:51:47.547] [INFO] [Thread-41] Ssenari başladıldı: Sual və ya cavab yalnız boşluq olduqda
+[2026-12-14 09:51:47.549] [STEP] [Thread-41] Qayda yoxlanıldı: Sual və ya cavab yalnız boşluq olduqda
+[2026-12-14 09:51:47.550] [RESULT] [Thread-44] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:47.552] [INFO] [Thread-44] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:47.554] [INFO] [Thread-47] Hibrid BDD mühiti hazırlandı.
+[2026-12-14 09:51:47.556] [ASSERT] [Thread-41] Ssenari [Sual və ya cavab yalnız boşluq olduqda] gözlənilən status: PASSED
+[2026-12-14 09:51:47.559] [INFO] [Thread-40] Hibrid BDD mühiti hazırlandı.
+[2026-12-14 09:51:47.560] [INFO] [Thread-40] Ssenari başladıldı: Müəllif adı 200 simvoldan uzun olduqda
+[2026-12-14 09:51:47.560] [STEP] [Thread-40] Qayda yoxlanıldı: Müəllif adı 200 simvoldan uzun olduqda
+[2026-12-14 09:51:47.560] [ASSERT] [Thread-40] Ssenari [Müəllif adı 200 simvoldan uzun olduqda] gözlənilən status: PASSED
+[2026-12-14 09:51:47.560] [RESULT] [Thread-43] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:47.561] [INFO] [Thread-47] Ssenari başladıldı: Sual 600 simvoldan uzun olduqda
+[2026-12-14 09:51:47.561] [INFO] [Thread-43] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:47.562] [RESULT] [Thread-45] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:47.561] [RESULT] [Thread-46] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:47.563] [INFO] [Thread-46] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:47.561] [STEP] [Thread-47] Qayda yoxlanıldı: Sual 600 simvoldan uzun olduqda
+[2026-12-14 09:51:47.563] [INFO] [Thread-45] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:47.564] [ASSERT] [Thread-47] Ssenari [Sual 600 simvoldan uzun olduqda] gözlənilən status: PASSED
+[2026-12-14 09:51:47.564] [RESULT] [Thread-43] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:47.568] [RESULT] [Thread-48] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:47.569] [INFO] [Thread-48] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:47.569] [RESULT] [Thread-41] Metod: runScenario | Status: PASSED
+[2026-12-14 09:51:47.573] [RESULT] [Thread-40] Metod: runScenario | Status: PASSED
+[2026-12-14 09:51:47.570] [INFO] [Thread-43] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:47.574] [INFO] [Thread-41] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:47.574] [INFO] [Thread-40] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:47.580] [RESULT] [Thread-47] Metod: runScenario | Status: PASSED
+[2026-12-14 09:51:47.582] [RESULT] [Thread-42] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:47.582] [INFO] [Thread-47] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:47.584] [INFO] [Thread-42] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:47.591] [RESULT] [Thread-39] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:47.593] [INFO] [Thread-39] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:47.600] [RESULT] [Thread-46] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:47.601] [INFO] [Thread-46] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:47.605] [RESULT] [Thread-40] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:47.606] [INFO] [Thread-40] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:47.610] [RESULT] [Thread-41] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:47.610] [RESULT] [Thread-44] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:47.611] [INFO] [Thread-41] Test metodu işə düşür: runScenario
+[2026-12-14 09:51:47.612] [RESULT] [Thread-45] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:47.619] [RESULT] [Thread-47] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:47.624] [RESULT] [Thread-43] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:47.627] [RESULT] [Thread-46] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:47.627] [RESULT] [Thread-42] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:47.627] [RESULT] [Thread-48] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:47.632] [RESULT] [Thread-39] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:47.634] [RESULT] [Thread-41] Metod: runScenario | Status: FAILED
+[2026-12-14 09:51:47.634] [RESULT] [Thread-40] Metod: runScenario | Status: FAILED
+[2026-12-14 10:11:57.797] [INFO] [Thread-40] Test metodu işə düşür: runScenario
+[2026-12-14 10:11:57.797] [INFO] [Thread-41] Test metodu işə düşür: runScenario
+[2026-12-14 10:11:57.797] [INFO] [Thread-39] Test metodu işə düşür: runScenario
+[2026-12-14 10:11:57.857] [INFO] [Thread-41] Hibrid BDD mühiti hazırlandı.
+[2026-12-14 10:11:57.857] [INFO] [Thread-40] Hibrid BDD mühiti hazırlandı.
+[2026-12-14 10:11:57.857] [INFO] [Thread-39] Hibrid BDD mühiti hazırlandı.
+[2026-12-14 10:11:57.862] [INFO] [Thread-41] Ssenari başladıldı: Sual 600 simvoldan uzun olduqda
+[2026-12-14 10:11:57.862] [INFO] [Thread-40] Ssenari başladıldı: Sual və ya cavab yalnız boşluq olduqda
+[2026-12-14 10:11:57.863] [INFO] [Thread-39] Ssenari başladıldı: Müəllif adı 200 simvoldan uzun olduqda
+[2026-12-14 10:11:57.864] [STEP] [Thread-41] Qayda yoxlanıldı: Sual 600 simvoldan uzun olduqda
+[2026-12-14 10:11:57.864] [STEP] [Thread-39] Qayda yoxlanıldı: Müəllif adı 200 simvoldan uzun olduqda
+[2026-12-14 10:11:57.864] [STEP] [Thread-40] Qayda yoxlanıldı: Sual və ya cavab yalnız boşluq olduqda
+[2026-12-14 10:11:57.865] [ASSERT] [Thread-41] Ssenari [Sual 600 simvoldan uzun olduqda] gözlənilən status: PASSED
+[2026-12-14 10:11:57.866] [ASSERT] [Thread-39] Ssenari [Müəllif adı 200 simvoldan uzun olduqda] gözlənilən status: PASSED
+[2026-12-14 10:11:57.865] [ASSERT] [Thread-40] Ssenari [Sual və ya cavab yalnız boşluq olduqda] gözlənilən status: PASSED
+[2026-12-14 10:11:57.869] [RESULT] [Thread-41] Metod: runScenario | Status: PASSED
+[2026-12-14 10:11:57.871] [RESULT] [Thread-39] Metod: runScenario | Status: PASSED
+[2026-12-14 10:11:57.873] [RESULT] [Thread-40] Metod: runScenario | Status: PASSED
+[2026-12-14 10:42:03.697] [INFO] [Thread-41] Test metodu işə düşür: runScenario
+[2026-12-14 10:42:03.697] [INFO] [Thread-40] Test metodu işə düşür: runScenario
+[2026-12-14 10:42:03.697] [INFO] [Thread-39] Test metodu işə düşür: runScenario
+[2026-12-14 10:42:03.767] [INFO] [Thread-40] Hibrid BDD mühiti hazırlandı.
+[2026-12-14 10:42:03.768] [INFO] [Thread-39] Hibrid BDD mühiti hazırlandı.
+[2026-12-14 10:42:03.768] [INFO] [Thread-41] Hibrid BDD mühiti hazırlandı.
+[2026-12-14 10:42:03.775] [INFO] [Thread-40] Ssenari başladıldı: Sual və ya cavab yalnız boşluq olduqda
+[2026-12-14 10:42:03.775] [INFO] [Thread-39] Ssenari başladıldı: Müəllif adı 200 simvoldan uzun olduqda
+[2026-12-14 10:42:03.775] [INFO] [Thread-41] Ssenari başladıldı: Sual 600 simvoldan uzun olduqda
+[2026-12-14 10:42:03.777] [STEP] [Thread-41] Qayda yoxlanıldı: Sual 600 simvoldan uzun olduqda
+[2026-12-14 10:42:03.777] [STEP] [Thread-39] Qayda yoxlanıldı: Müəllif adı 200 simvoldan uzun olduqda
+[2026-12-14 10:42:03.777] [STEP] [Thread-40] Qayda yoxlanıldı: Sual və ya cavab yalnız boşluq olduqda
+[2026-12-14 10:42:03.778] [ASSERT] [Thread-41] Ssenari [Sual 600 simvoldan uzun olduqda] gözlənilən status: PASSED
+[2026-12-14 10:42:03.779] [ASSERT] [Thread-39] Ssenari [Müəllif adı 200 simvoldan uzun olduqda] gözlənilən status: PASSED
+[2026-12-14 10:42:03.780] [ASSERT] [Thread-40] Ssenari [Sual və ya cavab yalnız boşluq olduqda] gözlənilən status: PASSED
+[2026-12-14 10:42:03.784] [RESULT] [Thread-40] Metod: runScenario | Status: PASSED
+[2026-12-14 10:42:03.784] [RESULT] [Thread-39] Metod: runScenario | Status: PASSED
+[2026-12-14 10:42:03.784] [RESULT] [Thread-41] Metod: runScenario | Status: PASSED

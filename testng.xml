@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Parabola UI Automation Suite" parallel="methods" thread-count="2">
+    <listeners>
+        <listener class-name="listeners.TestLogListener"/>
+    </listeners>
+
+    <test name="Smoke Tests">
+        <groups>
+            <run>
+                <include name="smoke"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="tests.AdditionalUiTests"/>
+        </classes>
+    </test>
+
+    <test name="Full UI Regression">
+        <groups>
+            <run>
+                <include name="regression"/>
+                <include name="smoke"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="tests.AdditionalUiTests"/>
+        </classes>
+    </test>
+</suite>
