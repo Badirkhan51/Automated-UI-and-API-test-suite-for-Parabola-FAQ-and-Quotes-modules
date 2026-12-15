@@ -20,7 +20,7 @@ Feature: Parabola Admin Quotes Module UI Automation
   # TC-Q-02: Yeni sitatın uğurla yaradılması
   Scenario: Create a new quote successfully
     When the admin opens the Add Quote form
-    And enters quote text "Consistency builds lasting mastery." and author "Vafa Isgandar"
+    And enters quote text "Consistency builds lasting mastery." and author "QA Automation Author"
     And submits the quote form
     Then a success notification should appear
     And the quote with text "Consistency builds lasting mastery." should be listed in the Quotes table
@@ -29,7 +29,7 @@ Feature: Parabola Admin Quotes Module UI Automation
   # TC-Q-03: Sitat mətni boş olduqda yaradılmanın qarşısının alınması
   Scenario: Prevent creating a quote with empty text field
     When the admin opens the Add Quote form
-    And enters quote text "" and author "Vafa Isgandar"
+    And enters quote text "" and author "QA Automation Author"
     And submits the quote form
     Then a validation error message should be displayed
     And the quote should not be added to the table
@@ -81,10 +81,10 @@ Feature: Parabola Admin Quotes Module UI Automation
     Then the quote creation result should be "<expectedResult>"
 
     Examples:
-      | quoteText          | author        | expectedResult |
-      | Ok.                | Author One    | success        |
-      | A very long quote sentence prepared to test upper character boundary behavior in the Parabola quotes module. | Author Two    | success        |
-      |                    | Author Three  | error          |
+      | quoteText                                                                                                  | author       | expectedResult |
+      | Ok.                                                                                                        | Author One   | success        |
+      | A very long quote sentence prepared to test upper character boundary behavior in the Parabola quotes module. | Author Two   | success        |
+      |                                                                                                            | Author Three | error          |
 
   @UI @Layout @TC-Q-10
   # TC-Q-10: Sitat əlavə etmə düyməsinin və cədvəl sütunlarının görünüşünün yoxlanılması

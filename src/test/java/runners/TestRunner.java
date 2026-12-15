@@ -4,9 +4,10 @@ import io.cucumber.testng.AbstractTestNGCucumberTests;
 import io.cucumber.testng.CucumberOptions;
 import org.testng.annotations.DataProvider;
 
+// Ardıcıl (parallel = false) Cucumber ssenari icrası üçün TestNG runner
 @CucumberOptions(
         features = "src/test/resources/features",
-        glue = {"stepdefs"},
+        glue = {"stepdefs", "hooks"},
         plugin = {
                 "pretty",
                 "html:target/cucumber-reports/test-runner-report.html",

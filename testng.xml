@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
-<suite name="Parabola UI Automation Suite" parallel="methods" thread-count="2">
+<suite name="Parabola Automation Suite" parallel="false">
     <listeners>
         <listener class-name="listeners.TestLogListener"/>
     </listeners>
@@ -25,6 +25,18 @@
         </groups>
         <classes>
             <class name="tests.AdditionalUiTests"/>
+        </classes>
+    </test>
+
+    <test name="API Tests">
+        <packages>
+            <package name="api"/>
+        </packages>
+    </test>
+
+    <test name="Cucumber BDD Tests">
+        <classes>
+            <class name="runners.TestRunner"/>
         </classes>
     </test>
 </suite>

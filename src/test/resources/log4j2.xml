@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<Configuration status="WARN">
+<Configuration status="WARN" monitorInterval="30" version="2.0">
     <Properties>
         <Property name="LOG_PATTERN">%d{yyyy-MM-dd HH:mm:ss.SSS} [%t] %-5level %logger{36} - %msg%n</Property>
         <Property name="LOG_FILE">target/logs/automation.log</Property>
@@ -7,11 +7,11 @@
 
     <Appenders>
         <Console name="Console" target="SYSTEM_OUT">
-            <PatternLayout pattern="${LOG_PATTERN}"/>
+            <PatternLayout pattern="${LOG_PATTERN}" charset="UTF-8"/>
         </Console>
 
-        <File name="FileLogger" fileName="${LOG_FILE}" append="false">
-            <PatternLayout pattern="${LOG_PATTERN}"/>
+        <File name="FileLogger" fileName="${LOG_FILE}" append="false" createOnDemand="true">
+            <PatternLayout pattern="${LOG_PATTERN}" charset="UTF-8"/>
         </File>
     </Appenders>
 

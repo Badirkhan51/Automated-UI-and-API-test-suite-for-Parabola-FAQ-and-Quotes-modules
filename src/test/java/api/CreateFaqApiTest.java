@@ -7,10 +7,6 @@ import org.testng.Assert;
 import org.testng.annotations.BeforeClass;
 import org.testng.annotations.Test;
 
-import java.net.URI;
-import java.net.http.HttpClient;
-import java.net.http.HttpRequest;
-import java.net.http.HttpResponse;
 import java.util.HashMap;
 import java.util.Map;
 
@@ -18,9 +14,21 @@ import static io.restassured.RestAssured.given;
 
 public class CreateFaqApiTest {
 
-    private static final String BASE_URL = "https://test.parabola.az";
+    private static final String BASE_URL = System.getProperty(
+            "parabola.base.url",
+            System.getenv().getOrDefault("PARABOLA_BASE_URL", "https://test.parabola.az")
+    );
     private static final String FAQ_ENDPOINT = "/parabola/faq";
-    private static final String BEARER_TOKEN = "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiI0MiIsImlhdCI6MTc5NzE5MjgwMiwiZXhwIjoxNzk3MjAwMDAyLCJyb2xlIjoiQURNSU4iLCJhdiI6MTEsImdyYWRlIjoxMSwicmVnaXN0ZXJlZEF0IjoxNzk2NTc2NDA1MjY4LCJlbWFpbCI6InZhZmEuaXNnYW5kYXJAbWFpbC5ydSJ9.ahOlEyDZ1w5b2781cILKP6X8wlTyml8-ilMxqE0oUbo";
+
+    private String resolveToken() {
+        String token = System.getProperty("parabola.token", System.getenv("PARABOLA_TOKEN"));
+        Assert.assertNotNull(
+                token,
+                "Auth token tapılmadı. '-Dparabola.token=...' və ya 'PARABOLA_TOKEN' ötürün."
+        );
+        Assert.assertFalse(token.isBlank(), "Auth token boş ola bilməz.");
+        return token.trim();
+    }
 
     @BeforeClass
     public void setup() {
@@ -29,6 +37,7 @@ public class CreateFaqApiTest {
 
     @Test(groups = {"api", "faq", "positive"})
     public void createFaqShouldReturn200Or201AndCreatedFields() {
+        String token = resolveToken();
         String unique = String.valueOf(System.currentTimeMillis());
         String question = "Test sual " + unique + "?";
         String answer = "Test cavab mətni " + unique;
@@ -42,7 +51,7 @@ public class CreateFaqApiTest {
         payload.put("active", active);
 
         Response response = given()
-                .header("Authorization", "Bearer " + BEARER_TOKEN)
+                .header("Authorization", "Bearer " + token)
                 .contentType(ContentType.JSON)
                 .accept(ContentType.JSON)
                 .body(payload)
@@ -73,15 +82,16 @@ public class CreateFaqApiTest {
             Assert.assertEquals(response.jsonPath().getBoolean("active"), active, "'active' uyğun gəlmədi");
         }
 
-        // Test məlumatını təmizləmək üçün silmə cəhdi
+        // Test məlumatını təmizləmək üçün silmə
         given()
-                .header("Authorization", "Bearer " + BEARER_TOKEN)
+                .header("Authorization", "Bearer " + token)
                 .when()
                 .delete(FAQ_ENDPOINT + "/" + idObj);
     }
 
     @Test(groups = {"api", "faq", "negative"})
-    public void createFaqWithBlankFieldsShouldReturnErrorStatus() throws Exception {
+    public void createFaqWithBlankFieldsShouldReturn400Or422() {
+        String token = resolveToken();
         String blankPayload = """
                 {
                   "question": "",
@@ -91,26 +101,23 @@ public class CreateFaqApiTest {
                 }
                 """;
 
-        HttpClient client = HttpClient.newHttpClient();
-        HttpRequest request = HttpRequest.newBuilder()
-                .uri(URI.create(BASE_URL + FAQ_ENDPOINT))
-                .header("Authorization", "Bearer " + BEARER_TOKEN)
-                .header("Content-Type", "application/json")
-                .header("Accept", "application/json")
-                .POST(HttpRequest.BodyPublishers.ofString(blankPayload))
-                .build();
+        Response response = given()
+                .header("Authorization", "Bearer " + token)
+                .contentType(ContentType.JSON)
+                .accept(ContentType.JSON)
+                .body(blankPayload)
+                .when()
+                .post(FAQ_ENDPOINT);
 
-        HttpResponse<String> response = client.send(request, HttpResponse.BodyHandlers.ofString());
-        int statusCode = response.statusCode();
-
+        int statusCode = response.getStatusCode();
         Assert.assertTrue(
-                statusCode == 400 || statusCode == 422 || statusCode == 401 || statusCode == 403 || statusCode == 500,
-                "Xəta statusu gözlənilirdi, gəldi: " + statusCode + " | Body: " + response.body()
+                statusCode == 400 || statusCode == 422,
+                "Boş sahələrlə sorğuya 400 və ya 422 gözlənilirdi, gəldi: " + statusCode + " | Body: " + response.getBody().asString()
         );
     }
 
     @Test(groups = {"api", "faq", "negative"})
-    public void createFaqWithoutTokenShouldReturn401Or403() throws Exception {
+    public void createFaqWithoutTokenShouldReturn401Or403() {
         String validPayload = """
                 {
                   "question": "Tokensiz FAQ testi?",
@@ -120,17 +127,14 @@ public class CreateFaqApiTest {
                 }
                 """;
 
-        HttpClient client = HttpClient.newHttpClient();
-        HttpRequest request = HttpRequest.newBuilder()
-                .uri(URI.create(BASE_URL + FAQ_ENDPOINT))
-                .header("Content-Type", "application/json")
-                .header("Accept", "application/json")
-                .POST(HttpRequest.BodyPublishers.ofString(validPayload))
-                .build();
+        Response response = given()
+                .contentType(ContentType.JSON)
+                .accept(ContentType.JSON)
+                .body(validPayload)
+                .when()
+                .post(FAQ_ENDPOINT);
 
-        HttpResponse<String> response = client.send(request, HttpResponse.BodyHandlers.ofString());
-        int statusCode = response.statusCode();
-
+        int statusCode = response.getStatusCode();
         Assert.assertTrue(
                 statusCode == 401 || statusCode == 403,
                 "Tokensiz POST FAQ sorğusuna 401 və ya 403 gözlənilirdi, gəldi: " + statusCode

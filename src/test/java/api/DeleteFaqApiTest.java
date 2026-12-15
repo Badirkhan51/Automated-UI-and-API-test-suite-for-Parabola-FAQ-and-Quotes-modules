@@ -18,10 +18,24 @@ import static io.restassured.RestAssured.given;
 
 public class DeleteFaqApiTest {
 
-    private static final String BASE_URL = "https://test.parabola.az";
+    private static final String BASE_URL = System.getProperty(
+            "parabola.base.url",
+            System.getenv().getOrDefault("PARABOLA_BASE_URL", "https://test.parabola.az")
+    );
     private static final String FAQ_ENDPOINT = "/parabola/faq";
-    private static final String FAQ_BY_ID_ENDPOINT = "/parabola/faq/105";
-    private static final String BEARER_TOKEN = "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiI0MiIsImlhdCI6MTc5NzE5MjgwMiwiZXhwIjoxNzk3MjAwMDAyLCJyb2xlIjoiQURNSU4iLCJhdiI6MTEsImdyYWRlIjoxMSwicmVnaXN0ZXJlZEF0IjoxNzk2NTc2NDA1MjY4LCJlbWFpbCI6InZhZmEuaXNnYW5kYXJAbWFpbC5ydSJ9.ahOlEyDZ1w5b2781cILKP6X8wlTyml8-ilMxqE0oUbo";
+    private static final String SAMPLE_FAQ_ID = System.getProperty("parabola.sample.faq.id", "999999");
+
+    private final HttpClient httpClient = HttpClient.newHttpClient();
+
+    private String resolveToken() {
+        String token = System.getProperty("parabola.token", System.getenv("PARABOLA_TOKEN"));
+        Assert.assertNotNull(
+                token,
+                "Auth token tapılmadı. '-Dparabola.token=...' və ya 'PARABOLA_TOKEN' ötürün."
+        );
+        Assert.assertFalse(token.isBlank(), "Auth token boş ola bilməz.");
+        return token.trim();
+    }
 
     @BeforeClass
     public void setup() {
@@ -30,6 +44,7 @@ public class DeleteFaqApiTest {
 
     @Test(groups = {"api", "faq", "positive"})
     public void createAndDeleteFaqShouldReturn200Or204() {
+        String token = resolveToken();
         String unique = String.valueOf(System.currentTimeMillis());
 
         Map<String, Object> payload = new HashMap<>();
@@ -39,7 +54,7 @@ public class DeleteFaqApiTest {
         payload.put("active", true);
 
         Response createRes = given()
-                .header("Authorization", "Bearer " + BEARER_TOKEN)
+                .header("Authorization", "Bearer " + token)
                 .contentType(ContentType.JSON)
                 .accept(ContentType.JSON)
                 .body(payload)
@@ -56,7 +71,7 @@ public class DeleteFaqApiTest {
         Assert.assertNotNull(createdId, "Yaradılan FAQ-ın 'id' sahəsi null olmamalıdır");
 
         Response deleteRes = given()
-                .header("Authorization", "Bearer " + BEARER_TOKEN)
+                .header("Authorization", "Bearer " + token)
                 .accept(ContentType.JSON)
                 .when()
                 .delete(FAQ_ENDPOINT + "/" + createdId);
@@ -70,14 +85,13 @@ public class DeleteFaqApiTest {
 
     @Test(groups = {"api", "faq", "negative"})
     public void deleteFaqWithoutTokenShouldReturn401Or403() throws Exception {
-        HttpClient client = HttpClient.newHttpClient();
         HttpRequest request = HttpRequest.newBuilder()
-                .uri(URI.create(BASE_URL + FAQ_BY_ID_ENDPOINT))
+                .uri(URI.create(BASE_URL + FAQ_ENDPOINT + "/" + SAMPLE_FAQ_ID))
                 .header("Accept", "application/json")
                 .DELETE()
                 .build();
 
-        HttpResponse<String> response = client.send(request, HttpResponse.BodyHandlers.ofString());
+        HttpResponse<String> response = httpClient.send(request, HttpResponse.BodyHandlers.ofString());
         int statusCode = response.statusCode();
 
         Assert.assertTrue(
@@ -88,15 +102,14 @@ public class DeleteFaqApiTest {
 
     @Test(groups = {"api", "faq", "negative"})
     public void deleteFaqWithInvalidTokenShouldReturn401Or403() throws Exception {
-        HttpClient client = HttpClient.newHttpClient();
         HttpRequest request = HttpRequest.newBuilder()
-                .uri(URI.create(BASE_URL + FAQ_BY_ID_ENDPOINT))
+                .uri(URI.create(BASE_URL + FAQ_ENDPOINT + "/" + SAMPLE_FAQ_ID))
                 .header("Authorization", "Bearer invalid_token_12345")
                 .header("Accept", "application/json")
                 .DELETE()
                 .build();
 
-        HttpResponse<String> response = client.send(request, HttpResponse.BodyHandlers.ofString());
+        HttpResponse<String> response = httpClient.send(request, HttpResponse.BodyHandlers.ofString());
         int statusCode = response.statusCode();
 
         Assert.assertTrue(

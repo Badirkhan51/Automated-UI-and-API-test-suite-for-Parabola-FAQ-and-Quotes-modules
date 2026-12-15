@@ -5,34 +5,48 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="9b386b08-2fcf-4a9a-88a1-49521a331b4f" name="Changes" comment="İnitial">
-      <change afterPath="$PROJECT_DIR$/docs/screenshots/10.Parabola_Hybrid_BDD_Parallel_Execution_Passed.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/screenshots/11.faqSectionVisibleOnHomePageWithoutLogin.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/screenshots/9.FaqAndQuotesUiTest.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/java/base/BaseHybridTest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/java/listeners/TestLogListener.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/java/runners/CucumberTestRunner.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/java/runners/HybridCucumberRunner.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/java/tests/AdditionalUiTests.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/java/ui/FaqAndQuotesUiTest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/java/ui/QuoteAuthorLengthUiTest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/java/ui/QuoteEmptyStateUiTest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/java/ui/UiSteps.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/java/utilities/DriverManager.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/java/utilities/ExecutionLogger.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/resources/features/parabola_hybrid.feature" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/resources/features/ui_scenarios.feature" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/resources/log4j2.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/testng.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/testng.xml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/testng.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/test/java/QuoteCreationValidationTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/QuoteCreationValidationTest.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/test/java/api/CreateFaqApiTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/api/CreateFaqApiTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/api/CreateQuoteNegativeApiTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/api/CreateQuoteNegativeApiTest.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/test/java/api/DeleteFaqApiTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/api/DeleteFaqApiTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/api/DeleteQuoteApiTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/api/DeleteQuoteApiTest.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/test/java/api/GetFaqsApiTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/api/GetFaqsApiTest.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/test/java/api/ParabolaApiClient.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/api/ParabolaApiClient.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/api/QuotesCrudApiTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/api/QuotesCrudApiTest.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/test/java/api/UpdateFaqApiTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/api/UpdateFaqApiTest.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/test/java/api/UpdateQuoteApiTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/api/UpdateQuoteApiTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/base/BaseHybridTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/base/BaseHybridTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/hooks/Hooks.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/hooks/Hooks.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/listeners/TestLogListener.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/listeners/TestLogListener.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/pages/FaqPage.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/pages/FaqPage.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/pages/QuotesAdminPage.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/pages/QuotesAdminPage.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/runners/CucumberTestRunner.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/runners/CucumberTestRunner.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/runners/HybridCucumberRunner.java" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/src/test/java/runners/TestRunner.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/runners/TestRunner.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/stepdefs/ApiSteps.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/stepdefs/ApiSteps.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/stepdefs/FaqSteps.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/stepdefs/FaqSteps.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/stepdefs/ParabolaSteps.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/stepdefs/ParabolaSteps.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/stepdefs/QuotesSteps.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/stepdefs/QuotesSteps.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/tests/AdditionalUiTests.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/tests/AdditionalUiTests.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/test/java/tests/BaseTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/tests/BaseTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/tests/HomePageTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/tests/HomePageTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/utilities/Driver.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/utilities/Driver.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/utilities/DriverManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/utilities/DriverManager.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/utilities/ExecutionLogger.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/utilities/ExecutionLogger.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/utilities/ScreenshotListener.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/utilities/ScreenshotListener.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/resources/features/faq_ui.feature" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/resources/features/faq_ui.feature" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/resources/features/parabola_api.feature" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/resources/features/parabola_api.feature" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/resources/features/parabola_hybrid.feature" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/resources/features/parabola_smoke.feature" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/resources/features/parabola_smoke.feature" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/resources/features/quotes_ui.feature" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/resources/features/quotes_ui.feature" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/resources/features/ui_scenarios.feature" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/resources/features/ui_scenarios.feature" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/resources/log4j2.xml" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/resources/log4j2.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/testng.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/testng.xml" beforeDir="false" afterPath="$PROJECT_DIR$/testng.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -65,23 +79,23 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.017217267435572" />
-      <entry key="MS500" value="1.443805668634749" />
-      <entry key="S2" value="1.8162030461509016" />
-      <entry key="S5" value="1.921975296137493" />
-      <entry key="S10" value="1.9601954468427212" />
-      <entry key="S30" value="1.9865517714899659" />
-      <entry key="S60" value="1.9932531255878159" />
-      <entry key="M2" value="1.9966208534783005" />
-      <entry key="M5" value="1.9986469686844623" />
-      <entry key="M10" value="1.999325199537808" />
-      <entry key="M15" value="1.9997045590534661" />
-      <entry key="M30" value="2.0122564293867042" />
-      <entry key="H1" value="2.113126436595094" />
-      <entry key="H2" value="2.390707834919042" />
-      <entry key="H4" value="2.9546032405967635" />
-      <entry key="D1" value="12.517510216693838" />
-      <entry key="W1" value="31.150029978539145" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0" />
+      <entry key="S30" value="1.0" />
+      <entry key="S60" value="1.0" />
+      <entry key="M2" value="1.0" />
+      <entry key="M5" value="1.0" />
+      <entry key="M10" value="1.0" />
+      <entry key="M15" value="1.0" />
+      <entry key="M30" value="1.0" />
+      <entry key="H1" value="1.0000000000000113" />
+      <entry key="H2" value="1.0000001743098814" />
+      <entry key="H4" value="1.0007978053073874" />
+      <entry key="D1" value="4.182371768573752" />
+      <entry key="W1" value="26.614845974522886" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -103,23 +117,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9816700093944818" />
-      <entry key="MS500" value="1.428971615205567" />
-      <entry key="S2" value="1.8108025829696217" />
-      <entry key="S5" value="1.9196223175529983" />
-      <entry key="S10" value="1.9589840992111058" />
-      <entry key="S30" value="1.986139973713163" />
-      <entry key="S60" value="1.993046207560853" />
-      <entry key="M2" value="1.996517138371304" />
-      <entry key="M5" value="1.9986054210109945" />
-      <entry key="M10" value="1.999304415235576" />
-      <entry key="M15" value="1.9996906910876169" />
-      <entry key="M30" value="2.012249114565803" />
-      <entry key="H1" value="2.1131212468225757" />
-      <entry key="H2" value="2.3907034628365667" />
-      <entry key="H4" value="2.9545998594932823" />
-      <entry key="D1" value="12.517499879127996" />
-      <entry key="W1" value="31.1500256430552" />
+      <entry key="MS100" value="0.8066417592221263" />
+      <entry key="MS500" value="0.9579352182226964" />
+      <entry key="S2" value="0.9893137269832234" />
+      <entry key="S5" value="0.9957117085734725" />
+      <entry key="S10" value="0.997853550664361" />
+      <entry key="S30" value="0.9992840043607165" />
+      <entry key="S60" value="0.9996419380761876" />
+      <entry key="M2" value="0.9998209530091814" />
+      <entry key="M5" value="0.9999283773563662" />
+      <entry key="M10" value="0.9999641880369348" />
+      <entry key="M15" value="0.9999761252154545" />
+      <entry key="M30" value="0.9999880625364758" />
+      <entry key="H1" value="0.9999940312504362" />
+      <entry key="H2" value="0.9999971899303217" />
+      <entry key="H4" value="1.0007963122036843" />
+      <entry key="D1" value="4.182368891718494" />
+      <entry key="W1" value="26.614842373901517" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{

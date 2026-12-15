@@ -25,11 +25,20 @@ public class AdditionalUiTests {
 
     private static final Logger log = LogManager.getLogger(AdditionalUiTests.class);
 
-    private static final String BASE_URL = "https://test.parabola.az";
+    private static final String BASE_URL = System.getProperty(
+            "parabola.base.url",
+            System.getenv().getOrDefault("PARABOLA_BASE_URL", "https://test.parabola.az")
+    );
     private static final String QUOTES_URL = BASE_URL + "/admin?section=quotes";
     private static final String HOME_FAQ_URL = BASE_URL + "/admin?section=home-faq";
-    private static final String EMAIL = "Vafa.isgandar@mail.ru";
-    private static final String PASSWORD = "987654321Vit*";
+    private static final String EMAIL = System.getProperty(
+            "parabola.admin.email",
+            System.getenv().getOrDefault("PARABOLA_ADMIN_EMAIL", "Vafa.isgandar@mail.ru")
+    );
+    private static final String PASSWORD = System.getProperty(
+            "parabola.admin.password",
+            System.getenv().getOrDefault("PARABOLA_ADMIN_PASSWORD", "987654321Vit*")
+    );
 
     @BeforeMethod(alwaysRun = true)
     public void setUp() {
@@ -101,7 +110,9 @@ public class AdditionalUiTests {
         searchInputs.get(0).clear();
         searchInputs.get(0).sendKeys("Aktiv" + Keys.ENTER);
         waitForNotLoading();
-        Assert.assertTrue(driver().findElement(By.tagName("body")).getText().length() > 0);
+        WebElement table = DriverManager.getWait()
+                .until(ExpectedConditions.visibilityOfElementLocated(By.xpath("//table")));
+        Assert.assertTrue(table.isDisplayed(), "Axtarışdan sonra sitat cədvəli görünməlidir");
     }
 
     @Test(groups = {"smoke", "quotes"})
@@ -109,7 +120,11 @@ public class AdditionalUiTests {
         log.info("tc19 icra olunur: Sitatlar bölməsinin mövcudluğu");
         openQuotesReady();
         String bodyText = driver().findElement(By.tagName("body")).getText();
-        Assert.assertTrue(bodyText.contains("Dahilərdən sitatlar") || bodyText.contains("sitat"));
+        Assert.assertTrue(
+                bodyText.contains("Dahilərdən sitatlar") || bodyText.toLowerCase(Locale.ROOT).contains("sitat"),
+                "Sitatlar bölməsinin başlığı/mətni səhifədə görünmədi"
+        );
+        Assert.assertTrue(countRows("//table//tbody//tr") >= 1, "Sitatlar cədvəlində ən azı bir sətir olmalıdır");
     }
 
     @Test(groups = {"regression", "faq"})
@@ -177,8 +192,13 @@ public class AdditionalUiTests {
         log.info("tc22 icra olunur: FAQ cədvəlində başlıq və sətirlərin görünməsi");
         openHomeFaqReady();
         String bodyText = driver().findElement(By.tagName("body")).getText();
-        Assert.assertTrue(bodyText.contains("Ana səhifə") || bodyText.contains("tez-tez verilən suallar") || bodyText.contains("element"));
-        Assert.assertTrue(countRows("//table//tbody//tr") >= 1);
+        Assert.assertTrue(
+                bodyText.contains("Ana səhifə")
+                        || bodyText.toLowerCase(Locale.ROOT).contains("tez-tez verilən suallar")
+                        || bodyText.toLowerCase(Locale.ROOT).contains("element"),
+                "FAQ bölməsinin başlıq mətni görünmədi"
+        );
+        Assert.assertTrue(countRows("//table//tbody//tr") >= 1, "FAQ cədvəlində ən azı bir sətir görünməlidir");
     }
 
     @Test(groups = {"regression", "faq"})
@@ -196,7 +216,7 @@ public class AdditionalUiTests {
 
         WebElement dialog = DriverManager.getWait()
                 .until(ExpectedConditions.visibilityOfElementLocated(By.xpath("//div[@role='dialog']")));
-        Assert.assertTrue(dialog.isDisplayed());
+        Assert.assertTrue(dialog.isDisplayed(), "FAQ redaktə modalı açılmalıdır");
     }
 
     @Test(groups = {"regression", "faq"})
@@ -230,7 +250,7 @@ public class AdditionalUiTests {
         cancelBtns.get(0).click();
         DriverManager.getWait().until(ExpectedConditions.invisibilityOf(dialog));
 
-        Assert.assertEquals(countRows("//table//tbody//tr"), initialRows);
+        Assert.assertEquals(countRows("//table//tbody//tr"), initialRows, "Ləğv edildikdən sonra sətir sayı dəyişməməlidir");
     }
 
     @Test(groups = {"smoke", "faq"})

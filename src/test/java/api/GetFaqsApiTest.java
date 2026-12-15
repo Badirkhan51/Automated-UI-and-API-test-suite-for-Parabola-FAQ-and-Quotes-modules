@@ -18,9 +18,26 @@ import static io.restassured.RestAssured.given;
 
 public class GetFaqsApiTest {
 
-    private static final String BASE_URL = "https://test.parabola.az";
-    private static final String FAQ_ENDPOINT = "/parabola/faq";
-    private static final String BEARER_TOKEN = "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiI0MiIsImlhdCI6MTc5NzE5MjgwMiwiZXhwIjoxNzk3MjAwMDAyLCJyb2xlIjoiQURNSU4iLCJhdiI6MTEsImdyYWRlIjoxMSwicmVnaXN0ZXJlZEF0IjoxNzk2NTc2NDA1MjY4LCJlbWFpbCI6InZhZmEuaXNnYW5kYXJAbWFpbC5ydSJ9.ahOlEyDZ1w5b2781cILKP6X8wlTyml8-ilMxqE0oUbo";
+    private static final String BASE_URL = System.getProperty(
+            "parabola.base.url",
+            System.getenv().getOrDefault("PARABOLA_BASE_URL", "https://test.parabola.az")
+    );
+    private static final String FAQ_ENDPOINT = System.getProperty(
+            "parabola.faq.endpoint",
+            System.getenv().getOrDefault("PARABOLA_FAQ_ENDPOINT", "/parabola/faq")
+    );
+
+    private final HttpClient httpClient = HttpClient.newHttpClient();
+
+    private String resolveToken() {
+        String token = System.getProperty("parabola.token", System.getenv("PARABOLA_TOKEN"));
+        Assert.assertNotNull(
+                token,
+                "Auth token tapılmadı. '-Dparabola.token=...' və ya 'PARABOLA_TOKEN' ötürün."
+        );
+        Assert.assertFalse(token.isBlank(), "Auth token boş ola bilməz.");
+        return token.trim();
+    }
 
     @BeforeClass
     public void setup() {
@@ -30,8 +47,10 @@ public class GetFaqsApiTest {
 
     @Test(groups = {"api", "faq", "positive"})
     public void getAllFaqsShouldReturn200AndList() {
+        String token = resolveToken();
+
         Response response = given()
-                .header("Authorization", "Bearer " + BEARER_TOKEN)
+                .header("Authorization", "Bearer " + token)
                 .accept(ContentType.JSON)
                 .when()
                 .get(FAQ_ENDPOINT);
@@ -63,14 +82,13 @@ public class GetFaqsApiTest {
 
     @Test(groups = {"api", "faq", "negative"})
     public void getFaqsWithoutTokenShouldReturn401Or403() throws Exception {
-        HttpClient client = HttpClient.newHttpClient();
         HttpRequest request = HttpRequest.newBuilder()
                 .uri(URI.create(BASE_URL + FAQ_ENDPOINT))
                 .header("Accept", "application/json")
                 .GET()
                 .build();
 
-        HttpResponse<String> response = client.send(request, HttpResponse.BodyHandlers.ofString());
+        HttpResponse<String> response = httpClient.send(request, HttpResponse.BodyHandlers.ofString());
         int statusCode = response.statusCode();
 
         Assert.assertTrue(
@@ -81,7 +99,6 @@ public class GetFaqsApiTest {
 
     @Test(groups = {"api", "faq", "negative"})
     public void getFaqsWithInvalidTokenShouldReturn401Or403() throws Exception {
-        HttpClient client = HttpClient.newHttpClient();
         HttpRequest request = HttpRequest.newBuilder()
                 .uri(URI.create(BASE_URL + FAQ_ENDPOINT))
                 .header("Authorization", "Bearer invalid_token_12345")
@@ -89,7 +106,7 @@ public class GetFaqsApiTest {
                 .GET()
                 .build();
 
-        HttpResponse<String> response = client.send(request, HttpResponse.BodyHandlers.ofString());
+        HttpResponse<String> response = httpClient.send(request, HttpResponse.BodyHandlers.ofString());
         int statusCode = response.statusCode();
 
         Assert.assertTrue(

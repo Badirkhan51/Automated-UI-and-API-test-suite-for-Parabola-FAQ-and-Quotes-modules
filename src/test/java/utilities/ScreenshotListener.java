@@ -19,23 +19,37 @@ import java.time.format.DateTimeFormatter;
 
 public class ScreenshotListener implements ITestListener {
 
-    private static final String SCREENSHOT_DIR = "Screenshots";
+    private static final String SCREENSHOT_DIR = System.getProperty(
+            "parabola.screenshot.dir",
+            "target/screenshots"
+    );
+    private static final DateTimeFormatter TIMESTAMP_FORMAT =
+            DateTimeFormatter.ofPattern("yyyyMMdd_HHmmss");
 
     @Override
     public void onTestFailure(ITestResult result) {
+        if (result == null) {
+            return;
+        }
+
         WebDriver driver = extractDriver(result);
-        if (driver instanceof TakesScreenshot takesScreenshot) {
+        if (driver instanceof TakesScreenshot) {
+            TakesScreenshot takesScreenshot = (TakesScreenshot) driver;
             try {
                 Path dirPath = Paths.get(SCREENSHOT_DIR);
                 Files.createDirectories(dirPath);
 
-                String timestamp = LocalDateTime.now().format(DateTimeFormatter.ofPattern("yyyyMMdd_HHmmss"));
-                String fileName = result.getName() + "_" + timestamp + ".png";
+                String rawName = result.getName() != null ? result.getName() : "unknown_test";
+                String safeName = rawName.replaceAll("[^a-zA-Z0-9._-]", "_");
+                String timestamp = LocalDateTime.now().format(TIMESTAMP_FORMAT);
+                String fileName = safeName + "_" + timestamp + ".png";
                 Path destination = dirPath.resolve(fileName);
 
                 File srcFile = takesScreenshot.getScreenshotAs(OutputType.FILE);
-                Files.copy(srcFile.toPath(), destination, StandardCopyOption.REPLACE_EXISTING);
-            } catch (IOException e) {
+                if (srcFile != null && srcFile.exists()) {
+                    Files.copy(srcFile.toPath(), destination, StandardCopyOption.REPLACE_EXISTING);
+                }
+            } catch (IOException | RuntimeException e) {
                 System.err.println("Ekran görüntüsü saxlanarkən xəta baş verdi: " + e.getMessage());
             }
         }
@@ -43,27 +57,32 @@ public class ScreenshotListener implements ITestListener {
 
     private WebDriver extractDriver(ITestResult result) {
         Object instance = result.getInstance();
-        if (instance == null) {
-            return null;
-        }
-
-        Class<?> clazz = instance.getClass();
-        while (clazz != null) {
-            for (Field field : clazz.getDeclaredFields()) {
-                if (WebDriver.class.isAssignableFrom(field.getType())) {
-                    try {
-                        field.setAccessible(true);
-                        Object value = field.get(instance);
-                        if (value instanceof WebDriver webDriver) {
-                            return webDriver;
+        if (instance != null) {
+            Class<?> clazz = instance.getClass();
+            while (clazz != null) {
+                for (Field field : clazz.getDeclaredFields()) {
+                    if (WebDriver.class.isAssignableFrom(field.getType())) {
+                        try {
+                            field.setAccessible(true);
+                            Object value = field.get(instance);
+                            if (value instanceof WebDriver) {
+                                return (WebDriver) value;
+                            }
+                        } catch (IllegalAccessException ignored) {
+                            // Əlçatan olmayan sahə buraxılır
                         }
-                    } catch (IllegalAccessException ignored) {
                     }
                 }
+                clazz = clazz.getSuperclass();
             }
-            clazz = clazz.getSuperclass();
         }
-        return null;
+
+        WebDriver managedDriver = DriverManager.getDriver();
+        if (managedDriver != null) {
+            return managedDriver;
+        }
+
+        return Driver.getDriver();
     }
 
     @Override

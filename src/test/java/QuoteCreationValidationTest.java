@@ -5,6 +5,9 @@ import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.chrome.ChromeOptions;
+import org.openqa.selenium.firefox.FirefoxDriver;
+import org.openqa.selenium.safari.SafariDriver;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
 import org.testng.Assert;
@@ -17,31 +20,59 @@ import utilities.ScreenshotListener;
 
 import java.time.Duration;
 import java.util.List;
+import java.util.Locale;
 
 @Listeners(ScreenshotListener.class)
 public class QuoteCreationValidationTest {
 
-    public static WebDriver driver;
+    private WebDriver driver;
     private WebDriverWait wait;
 
-    private static final String QUOTES_URL = "https://test.parabola.az/admin?section=quotes";
-    private static final String ADMIN_EMAIL = "Vafa.isgandar@mail.ru";
-    private static final String ADMIN_PASSWORD = "987654321Vit*";
+    private static final String BASE_URL = System.getProperty(
+            "parabola.base.url",
+            System.getenv().getOrDefault("PARABOLA_BASE_URL", "https://test.parabola.az")
+    );
+    private static final String QUOTES_URL = BASE_URL + "/admin?section=quotes";
+    private static final String ADMIN_EMAIL = System.getProperty(
+            "parabola.admin.email",
+            System.getenv().getOrDefault("PARABOLA_ADMIN_EMAIL", "Vafa.isgandar@mail.ru")
+    );
+    private static final String ADMIN_PASSWORD = System.getProperty(
+            "parabola.admin.password",
+            System.getenv().getOrDefault("PARABOLA_ADMIN_PASSWORD", "987654321Vit*")
+    );
 
-    @BeforeMethod
+    @BeforeMethod(alwaysRun = true)
     public void setUp() {
-        driver = new ChromeDriver();
-        driver.manage().window().maximize();
+        driver = createDriver();
+        try {
+            driver.manage().window().maximize();
+        } catch (Exception ignored) {
+            // Bəzi mühitlərdə maximize dəstəklənməyə bilər
+        }
         wait = new WebDriverWait(driver, Duration.ofSeconds(15));
 
-        openQuotesPageWithLogin();
+        try {
+            openQuotesPageWithLogin();
+        } catch (RuntimeException e) {
+            tearDown();
+            throw e;
+        }
     }
 
     @AfterMethod(alwaysRun = true)
     public void tearDown() {
         if (driver != null) {
-            driver.quit();
+            try {
+                driver.quit();
+            } finally {
+                driver = null;
+            }
         }
+    }
+
+    public WebDriver getDriver() {
+        return driver;
     }
 
     @DataProvider(name = "invalidQuoteInputs")
@@ -56,7 +87,7 @@ public class QuoteCreationValidationTest {
         };
     }
 
-    @Test(dataProvider = "invalidQuoteInputs")
+    @Test(dataProvider = "invalidQuoteInputs", groups = {"regression", "quotes"})
     public void verifyInvalidOrBlankQuoteNotCreated(String quoteText, String authorText, String caseDescription) {
         waitForQuotesSectionReady();
         int initialCount = getQuotesRowCount();
@@ -120,6 +151,27 @@ public class QuoteCreationValidationTest {
         }
     }
 
+    private WebDriver createDriver() {
+        String browser = System.getProperty(
+                "browser",
+                System.getenv().getOrDefault("BROWSER", "chrome")
+        ).trim().toLowerCase(Locale.ROOT);
+
+        switch (browser) {
+            case "safari":
+                return new SafariDriver();
+            case "firefox":
+                return new FirefoxDriver();
+            case "chrome":
+            default:
+                ChromeOptions options = new ChromeOptions();
+                if (Boolean.parseBoolean(System.getProperty("headless", "false"))) {
+                    options.addArguments("--headless=new");
+                }
+                return new ChromeDriver(options);
+        }
+    }
+
     private void openQuotesPageWithLogin() {
         driver.get(QUOTES_URL);
         waitForDocumentReady();
@@ -164,7 +216,9 @@ public class QuoteCreationValidationTest {
     private void waitForQuotesSectionReady() {
         wait.until(d -> {
             String bodyText = d.findElement(By.tagName("body")).getText();
-            return bodyText != null && !bodyText.trim().isEmpty() && !bodyText.contains("Yüklənir");
+            boolean loadedText = bodyText != null && !bodyText.trim().isEmpty() && !bodyText.contains("Yüklənir");
+            boolean sectionPresent = !d.findElements(By.xpath("//section[@id='quotes']//table")).isEmpty();
+            return loadedText && sectionPresent;
         });
     }
 

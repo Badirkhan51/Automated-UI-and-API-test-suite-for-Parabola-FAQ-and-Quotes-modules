@@ -7,9 +7,8 @@ import org.testng.annotations.Listeners;
 
 @Listeners(TestLogListener.class)
 @CucumberOptions(
-        features = "src/test/resources/features/ui_scenarios.feature",
-        glue = {"ui"},
-        tags = "@UiSmoke",
+        features = "src/test/resources/features",
+        glue = {"stepdefs", "hooks"},
         plugin = {
                 "pretty",
                 "html:target/cucumber-reports/cucumber.html",

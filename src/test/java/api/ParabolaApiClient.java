@@ -11,25 +11,46 @@ import java.util.Map;
 // Quotes və FAQ REST API sorğularını göndərən sinif
 public class ParabolaApiClient {
 
-    private static final String BASE_URL = "https://test.parabola.az";
-    private static final String QUOTES_PATH = "/parabola/quotes";
-    private static final String FAQS_LIST_PATH = "/parabola/faqs";
-    private static final String FAQ_ITEM_PATH = "/parabola/faq";
+    private static final String BASE_URL = System.getProperty(
+            "parabola.base.url",
+            System.getenv().getOrDefault("PARABOLA_BASE_URL", "https://test.parabola.az")
+    );
+    private static final String QUOTES_PATH = System.getProperty(
+            "parabola.quotes.endpoint",
+            System.getenv().getOrDefault("PARABOLA_QUOTES_ENDPOINT", "/parabola/quotes")
+    );
+    private static final String FAQS_LIST_PATH = System.getProperty(
+            "parabola.faqs.list.endpoint",
+            System.getenv().getOrDefault("PARABOLA_FAQS_LIST_ENDPOINT", "/parabola/faqs")
+    );
+    private static final String FAQ_ITEM_PATH = System.getProperty(
+            "parabola.faq.endpoint",
+            System.getenv().getOrDefault("PARABOLA_FAQ_ENDPOINT", "/parabola/faq")
+    );
+    private static final String QUOTE_FIELD = System.getProperty(
+            "parabola.quote.field",
+            System.getenv().getOrDefault("PARABOLA_QUOTE_FIELD", "quoteText")
+    );
 
     private String authToken;
 
     public ParabolaApiClient() {
         RestAssured.baseURI = BASE_URL;
         RestAssured.enableLoggingOfRequestAndResponseIfValidationFails();
+        String envToken = System.getProperty("parabola.token", System.getenv("PARABOLA_TOKEN"));
+        if (envToken != null && !envToken.isBlank()) {
+            this.authToken = envToken.trim();
+        }
     }
 
     public ParabolaApiClient(String authToken) {
-        this();
-        this.authToken = authToken;
+        RestAssured.baseURI = BASE_URL;
+        RestAssured.enableLoggingOfRequestAndResponseIfValidationFails();
+        this.authToken = (authToken != null && !authToken.isBlank()) ? authToken.trim() : null;
     }
 
     public void setAuthToken(String authToken) {
-        this.authToken = authToken;
+        this.authToken = (authToken != null && !authToken.isBlank()) ? authToken.trim() : null;
     }
 
     public void clearAuthToken() {
@@ -64,7 +85,7 @@ public class ParabolaApiClient {
     public Response createQuote(String text, String author) {
         Map<String, Object> body = new HashMap<>();
         if (text != null) {
-            body.put("quote", text);
+            body.put(QUOTE_FIELD, text);
         }
         if (author != null) {
             body.put("author", author);
@@ -79,7 +100,7 @@ public class ParabolaApiClient {
     public Response updateQuote(Object id, String text, String author) {
         Map<String, Object> body = new HashMap<>();
         if (text != null) {
-            body.put("quote", text);
+            body.put(QUOTE_FIELD, text);
         }
         if (author != null) {
             body.put("author", author);

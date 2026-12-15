@@ -10,16 +10,27 @@ import java.net.http.HttpResponse;
 
 public class CreateQuoteNegativeApiTest {
 
-    private static final String BASE_URL = "https://test.parabola.az";
+    private static final String BASE_URL = System.getProperty(
+            "parabola.base.url",
+            System.getenv().getOrDefault("PARABOLA_BASE_URL", "https://test.parabola.az")
+    );
     private static final String QUOTES_ENDPOINT = "/parabola/quotes";
-    private static final String BEARER_TOKEN = "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiI0MiIsImlhdCI6MTc5NzE4NjcxNSwiZXhwIjoxNzk3MTkzOTE1LCJyb2xlIjoiQURNSU4iLCJhdiI6MTEsImdyYWRlIjoxMSwicmVnaXN0ZXJlZEF0IjoxNzk2NTc2NDA1MjY4LCJlbWFpbCI6InZhZmEuaXNnYW5kYXJAbWFpbC5ydSJ9.NlMjfTR_b9MDJv7vRzfLLAMSjICsP5Yf_Z-tycY-TkQ";
 
-    private HttpClient client() {
-        return HttpClient.newHttpClient();
+    private final HttpClient httpClient = HttpClient.newHttpClient();
+
+    private String resolveToken() {
+        String token = System.getProperty("parabola.token", System.getenv("PARABOLA_TOKEN"));
+        Assert.assertNotNull(
+                token,
+                "Auth token tapılmadı. '-Dparabola.token=...' və ya 'PARABOLA_TOKEN' ötürün."
+        );
+        Assert.assertFalse(token.isBlank(), "Auth token boş ola bilməz.");
+        return token.trim();
     }
 
     @Test(groups = {"api", "quotes", "negative"})
     public void createQuoteWithBlankFieldsShouldReturn400AndValidationErrors() throws Exception {
+        String token = resolveToken();
         String blankPayload = """
                 {
                   "quoteText": "",
@@ -31,13 +42,13 @@ public class CreateQuoteNegativeApiTest {
 
         HttpRequest request = HttpRequest.newBuilder()
                 .uri(URI.create(BASE_URL + QUOTES_ENDPOINT))
-                .header("Authorization", "Bearer " + BEARER_TOKEN)
+                .header("Authorization", "Bearer " + token)
                 .header("Content-Type", "application/json")
                 .header("Accept", "application/json")
                 .POST(HttpRequest.BodyPublishers.ofString(blankPayload))
                 .build();
 
-        HttpResponse<String> response = client().send(request, HttpResponse.BodyHandlers.ofString());
+        HttpResponse<String> response = httpClient.send(request, HttpResponse.BodyHandlers.ofString());
 
         Assert.assertEquals(
                 response.statusCode(),
@@ -75,7 +86,7 @@ public class CreateQuoteNegativeApiTest {
                 .POST(HttpRequest.BodyPublishers.ofString(payload))
                 .build();
 
-        HttpResponse<String> response = client().send(request, HttpResponse.BodyHandlers.ofString());
+        HttpResponse<String> response = httpClient.send(request, HttpResponse.BodyHandlers.ofString());
         int statusCode = response.statusCode();
 
         Assert.assertTrue(
