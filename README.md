@@ -68,4 +68,3 @@ Parallel runs rely on DriverManager (ThreadLocal<WebDriver>) to prevent WebDrive
 
 ---
 
-İstəsən, `Screenshots/` qovluğundakı konkret şəkil fayllarının adlarını yazsan, həmin bölmədə fayl adlarını da dəqiq göstərə bilərəm.
