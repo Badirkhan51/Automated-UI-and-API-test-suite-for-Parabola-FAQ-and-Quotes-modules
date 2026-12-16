@@ -270,3 +270,175 @@
 2026-12-14T02:15:13.553652 [main] END   | Scenario: Validate quote text length boundaries | Status: FAILED
 2026-12-14T02:15:13.561411 [main] START | Scenario: Verify Quotes form buttons and table columns alignment | Tags: [@Quotes, @UI, @UI, @Layout, @TC-Q-10]
 2026-12-14T02:15:24.013223 [main] END   | Scenario: Verify Quotes form buttons and table columns alignment | Status: FAILED
+2026-12-16T04:11:20.712547 [main] START | Scenario: Verify FAQ section loads successfully | Tags: [@FAQ, @UI, @Smoke, @Positive, @TC-F-01]
+2026-12-16T04:11:25.860575 [main] END   | Scenario: Verify FAQ section loads successfully | Status: FAILED
+2026-12-16T04:11:25.881235 [main] START | Scenario: Create a new FAQ item with valid question and answer | Tags: [@FAQ, @UI, @Positive, @TC-F-02]
+2026-12-16T07:56:52.749408 [main] END   | Scenario: Create a new FAQ item with valid question and answer | Status: FAILED
+2026-12-16T07:56:52.759205 [main] START | Scenario: Prevent saving FAQ when question is empty | Tags: [@FAQ, @UI, @Negative, @TC-F-03]
+2026-12-16T07:57:49.527069 [main] END   | Scenario: Prevent saving FAQ when question is empty | Status: FAILED
+2026-12-16T07:57:49.530307 [main] START | Scenario: Prevent saving FAQ when answer is empty | Tags: [@FAQ, @UI, @Negative, @TC-F-04]
+2026-12-16T07:57:50.227024 [main] END   | Scenario: Prevent saving FAQ when answer is empty | Status: FAILED
+2026-12-16T07:57:50.229875 [main] START | Scenario: Update an existing FAQ question and answer | Tags: [@FAQ, @UI, @Positive, @TC-F-05]
+2026-12-16T07:57:50.857296 [main] END   | Scenario: Update an existing FAQ question and answer | Status: FAILED
+2026-12-16T07:57:50.859511 [main] START | Scenario: Delete an existing FAQ item | Tags: [@FAQ, @UI, @Positive, @TC-F-06]
+2026-12-16T07:57:51.480398 [main] END   | Scenario: Delete an existing FAQ item | Status: FAILED
+2026-12-16T07:57:51.482719 [main] START | Scenario: Expand an FAQ item in the list to view its answer | Tags: [@FAQ, @UI, @Positive, @TC-F-07]
+2026-12-16T07:57:52.117032 [main] END   | Scenario: Expand an FAQ item in the list to view its answer | Status: FAILED
+2026-12-16T07:57:52.124897 [main] START | Scenario: Validate FAQ inputs across positive and negative cases | Tags: [@FAQ, @UI, @Boundary, @TC-F-08]
+2026-12-16T07:57:52.787369 [main] END   | Scenario: Validate FAQ inputs across positive and negative cases | Status: FAILED
+2026-12-16T07:57:52.799256 [main] START | Scenario: Validate FAQ inputs across positive and negative cases | Tags: [@FAQ, @UI, @Boundary, @TC-F-08]
+2026-12-16T07:57:53.437894 [main] END   | Scenario: Validate FAQ inputs across positive and negative cases | Status: FAILED
+2026-12-16T07:57:53.440058 [main] START | Scenario: Validate FAQ inputs across positive and negative cases | Tags: [@FAQ, @UI, @Boundary, @TC-F-08]
+2026-12-16T07:57:54.064379 [main] END   | Scenario: Validate FAQ inputs across positive and negative cases | Status: FAILED
+2026-12-16T07:57:54.066758 [main] START | Scenario: Validate FAQ inputs across positive and negative cases | Tags: [@FAQ, @UI, @Boundary, @TC-F-08]
+2026-12-16T07:57:54.694585 [main] END   | Scenario: Validate FAQ inputs across positive and negative cases | Status: FAILED
+2026-12-16T07:57:54.699734 [main] START | Scenario: Verify FAQ page navigation and action controls | Tags: [@FAQ, @UI, @UI, @Layout, @TC-F-09]
+2026-12-16T07:57:55.410502 [main] END   | Scenario: Verify FAQ page navigation and action controls | Status: FAILED
+2026-12-16T07:57:55.412401 [main] START | Scenario: Get list of quotes via API | Tags: [@API, @Quotes, @FAQ, @Smoke, @Positive, @TC-API-01]
+2026-12-16T07:57:55.989030 [main] END   | Scenario: Get list of quotes via API | Status: FAILED
+2026-12-16T07:57:55.991773 [main] START | Scenario: Create a new quote via POST API request | Tags: [@API, @Quotes, @FAQ, @Positive, @TC-API-02]
+2026-12-16T07:57:56.620429 [main] END   | Scenario: Create a new quote via POST API request | Status: FAILED
+2026-12-16T07:57:56.622152 [main] START | Scenario: Reject invalid quote payload with missing required fields | Tags: [@API, @Quotes, @FAQ, @Negative, @TC-API-03]
+2026-12-16T07:57:57.012925 [main] END   | Scenario: Reject invalid quote payload with missing required fields | Status: FAILED
+2026-12-16T07:57:57.016581 [main] START | Scenario: Update an existing quote via API | Tags: [@API, @Quotes, @FAQ, @Positive, @TC-API-04]
+2026-12-16T07:57:57.462049 [main] END   | Scenario: Update an existing quote via API | Status: FAILED
+2026-12-16T07:57:57.463442 [main] START | Scenario: Delete a quote via DELETE API request | Tags: [@API, @Quotes, @FAQ, @Positive, @TC-API-05]
+2026-12-16T07:57:57.724304 [main] END   | Scenario: Delete a quote via DELETE API request | Status: FAILED
+2026-12-16T07:57:57.725591 [main] START | Scenario: Handle request for non-existent quote ID | Tags: [@API, @Quotes, @FAQ, @Negative, @TC-API-06]
+2026-12-16T07:57:57.984144 [main] END   | Scenario: Handle request for non-existent quote ID | Status: FAILED
+2026-12-16T07:57:57.986579 [main] START | Scenario: Get list of FAQ items via API | Tags: [@API, @Quotes, @FAQ, @Smoke, @Positive, @TC-API-07]
+2026-12-16T07:57:58.234561 [main] END   | Scenario: Get list of FAQ items via API | Status: FAILED
+2026-12-16T07:57:58.236718 [main] START | Scenario: Create a new FAQ item via POST API request | Tags: [@API, @Quotes, @FAQ, @Positive, @TC-API-08]
+2026-12-16T07:57:58.509268 [main] END   | Scenario: Create a new FAQ item via POST API request | Status: FAILED
+2026-12-16T07:57:58.512905 [main] START | Scenario: Reject invalid FAQ payload with missing answer | Tags: [@API, @Quotes, @FAQ, @Negative, @TC-API-09]
+2026-12-16T07:57:58.769373 [main] END   | Scenario: Reject invalid FAQ payload with missing answer | Status: FAILED
+2026-12-16T07:57:58.771262 [main] START | Scenario: Delete an FAQ item via DELETE API request | Tags: [@API, @Quotes, @FAQ, @Positive, @TC-API-10]
+2026-12-16T07:57:59.054416 [main] END   | Scenario: Delete an FAQ item via DELETE API request | Status: FAILED
+2026-12-16T07:57:59.055832 [main] START | Scenario: Verify unauthorized access is rejected when token is missing | Tags: [@API, @Quotes, @FAQ, @Negative, @TC-API-11]
+2026-12-16T07:57:59.318822 [main] END   | Scenario: Verify unauthorized access is rejected when token is missing | Status: PASSED
+2026-12-16T07:57:59.319846 [main] START | Scenario: Validate API response status for various payloads | Tags: [@API, @Quotes, @FAQ, @Boundary, @TC-API-12]
+2026-12-16T07:57:59.587419 [main] END   | Scenario: Validate API response status for various payloads | Status: FAILED
+2026-12-16T07:57:59.588959 [main] START | Scenario: Validate API response status for various payloads | Tags: [@API, @Quotes, @FAQ, @Boundary, @TC-API-12]
+2026-12-16T07:57:59.886955 [main] END   | Scenario: Validate API response status for various payloads | Status: FAILED
+2026-12-16T07:57:59.888992 [main] START | Scenario: Validate API response status for various payloads | Tags: [@API, @Quotes, @FAQ, @Boundary, @TC-API-12]
+2026-12-16T07:58:00.130008 [main] END   | Scenario: Validate API response status for various payloads | Status: FAILED
+2026-12-16T07:58:00.132260 [main] START | Scenario: FAQ modulunun yoxlanilmasi | Tags: [@FAQ, @Quotes, @Smoke, @FAQ, @Smoke]
+2026-12-16T07:58:00.387527 [main] END   | Scenario: FAQ modulunun yoxlanilmasi | Status: FAILED
+2026-12-16T07:58:00.389336 [main] START | Scenario: Sitatlar modulunun yoxlanilmasi | Tags: [@FAQ, @Quotes, @Smoke, @Quotes, @Smoke]
+2026-12-16T07:58:00.635186 [main] END   | Scenario: Sitatlar modulunun yoxlanilmasi | Status: FAILED
+2026-12-16T07:58:00.637369 [main] START | Scenario: Verify Quotes section loads with existing quotes list | Tags: [@Quotes, @UI, @Smoke, @Positive, @TC-Q-01]
+2026-12-16T07:58:11.663170 [main] END   | Scenario: Verify Quotes section loads with existing quotes list | Status: FAILED
+2026-12-16T07:58:11.669349 [main] START | Scenario: Create a new quote successfully | Tags: [@Quotes, @UI, @Positive, @TC-Q-02]
+2026-12-16T07:58:22.127904 [main] END   | Scenario: Create a new quote successfully | Status: FAILED
+2026-12-16T07:58:22.135175 [main] START | Scenario: Prevent creating a quote with empty text field | Tags: [@Quotes, @UI, @Negative, @TC-Q-03]
+2026-12-16T07:58:32.413267 [main] END   | Scenario: Prevent creating a quote with empty text field | Status: FAILED
+2026-12-16T07:58:32.418632 [main] START | Scenario: Prevent creating a quote with empty author field | Tags: [@Quotes, @UI, @Negative, @TC-Q-04]
+2026-12-16T07:58:42.707671 [main] END   | Scenario: Prevent creating a quote with empty author field | Status: FAILED
+2026-12-16T07:58:42.710481 [main] START | Scenario: Edit an existing quote text and author | Tags: [@Quotes, @UI, @Positive, @TC-Q-05]
+2026-12-16T07:58:52.972147 [main] END   | Scenario: Edit an existing quote text and author | Status: FAILED
+2026-12-16T07:58:52.986703 [main] START | Scenario: Delete an existing quote | Tags: [@Quotes, @UI, @Positive, @TC-Q-06]
+2026-12-16T07:59:03.291885 [main] END   | Scenario: Delete an existing quote | Status: FAILED
+2026-12-16T07:59:03.297314 [main] START | Scenario: Search or filter quotes by keyword | Tags: [@Quotes, @UI, @Positive, @TC-Q-07]
+2026-12-16T07:59:13.576602 [main] END   | Scenario: Search or filter quotes by keyword | Status: FAILED
+2026-12-16T07:59:13.579490 [main] START | Scenario: Toggle quote active or inactive status | Tags: [@Quotes, @UI, @Positive, @TC-Q-08]
+2026-12-16T07:59:23.825184 [main] END   | Scenario: Toggle quote active or inactive status | Status: FAILED
+2026-12-16T07:59:23.830768 [main] START | Scenario: Validate quote text length boundaries | Tags: [@Quotes, @UI, @Boundary, @TC-Q-09]
+2026-12-16T07:59:34.099816 [main] END   | Scenario: Validate quote text length boundaries | Status: FAILED
+2026-12-16T07:59:34.104060 [main] START | Scenario: Validate quote text length boundaries | Tags: [@Quotes, @UI, @Boundary, @TC-Q-09]
+2026-12-16T07:59:44.412930 [main] END   | Scenario: Validate quote text length boundaries | Status: FAILED
+2026-12-16T07:59:44.419301 [main] START | Scenario: Validate quote text length boundaries | Tags: [@Quotes, @UI, @Boundary, @TC-Q-09]
+2026-12-16T07:59:54.671894 [main] END   | Scenario: Validate quote text length boundaries | Status: FAILED
+2026-12-16T07:59:54.677142 [main] START | Scenario: Verify Quotes form buttons and table columns alignment | Tags: [@Quotes, @UI, @UI, @Layout, @TC-Q-10]
+2026-12-16T08:00:04.942645 [main] END   | Scenario: Verify Quotes form buttons and table columns alignment | Status: FAILED
+2026-12-16T08:00:04.976475 [main] START | Scenario: Home page loads without login | Tags: [@UI, @Smoke, @UiSmoke, @UiSmoke, @Smoke, @UI]
+2026-12-16T08:00:04.976958 [main] END   | Scenario: Home page loads without login | Status: PASSED
+2026-12-16T08:00:04.979139 [main] START | Scenario: Admin quotes section opens | Tags: [@UI, @Smoke, @UiSmoke, @UiSmoke, @Smoke, @UI]
+2026-12-16T08:00:04.979923 [main] END   | Scenario: Admin quotes section opens | Status: PASSED
+2026-12-16T08:00:04.983968 [main] START | Scenario: Admin FAQ section opens | Tags: [@UI, @Smoke, @UiSmoke, @UiSmoke, @Smoke, @UI]
+2026-12-16T08:00:04.984545 [main] END   | Scenario: Admin FAQ section opens | Status: PASSED
+2026-12-16T08:10:15.153696 [main] START | Scenario: Verify FAQ section loads successfully | Tags: [@FAQ, @UI, @Smoke, @Positive, @TC-F-01]
+2026-12-16T08:10:19.359207 [main] END   | Scenario: Verify FAQ section loads successfully | Status: FAILED
+2026-12-16T08:10:19.384782 [main] START | Scenario: Create a new FAQ item with valid question and answer | Tags: [@FAQ, @UI, @Positive, @TC-F-02]
+2026-12-16T08:10:20.131089 [main] END   | Scenario: Create a new FAQ item with valid question and answer | Status: FAILED
+2026-12-16T08:10:20.133035 [main] START | Scenario: Prevent saving FAQ when question is empty | Tags: [@FAQ, @UI, @Negative, @TC-F-03]
+2026-12-16T08:10:20.887469 [main] END   | Scenario: Prevent saving FAQ when question is empty | Status: FAILED
+2026-12-16T08:10:20.911556 [main] START | Scenario: Prevent saving FAQ when answer is empty | Tags: [@FAQ, @UI, @Negative, @TC-F-04]
+2026-12-16T08:10:21.627553 [main] END   | Scenario: Prevent saving FAQ when answer is empty | Status: FAILED
+2026-12-16T08:10:21.637209 [main] START | Scenario: Update an existing FAQ question and answer | Tags: [@FAQ, @UI, @Positive, @TC-F-05]
+2026-12-16T08:10:22.368604 [main] END   | Scenario: Update an existing FAQ question and answer | Status: FAILED
+2026-12-16T08:10:22.394748 [main] START | Scenario: Delete an existing FAQ item | Tags: [@FAQ, @UI, @Positive, @TC-F-06]
+2026-12-16T08:10:23.031948 [main] END   | Scenario: Delete an existing FAQ item | Status: FAILED
+2026-12-16T08:10:23.033596 [main] START | Scenario: Expand an FAQ item in the list to view its answer | Tags: [@FAQ, @UI, @Positive, @TC-F-07]
+2026-12-16T08:10:23.660058 [main] END   | Scenario: Expand an FAQ item in the list to view its answer | Status: FAILED
+2026-12-16T08:10:23.667413 [main] START | Scenario: Validate FAQ inputs across positive and negative cases | Tags: [@FAQ, @UI, @Boundary, @TC-F-08]
+2026-12-16T08:10:24.303068 [main] END   | Scenario: Validate FAQ inputs across positive and negative cases | Status: FAILED
+2026-12-16T08:10:24.305790 [main] START | Scenario: Validate FAQ inputs across positive and negative cases | Tags: [@FAQ, @UI, @Boundary, @TC-F-08]
+2026-12-16T08:10:24.932279 [main] END   | Scenario: Validate FAQ inputs across positive and negative cases | Status: FAILED
+2026-12-16T08:10:24.934929 [main] START | Scenario: Validate FAQ inputs across positive and negative cases | Tags: [@FAQ, @UI, @Boundary, @TC-F-08]
+2026-12-16T08:10:25.556171 [main] END   | Scenario: Validate FAQ inputs across positive and negative cases | Status: FAILED
+2026-12-16T08:10:25.559746 [main] START | Scenario: Validate FAQ inputs across positive and negative cases | Tags: [@FAQ, @UI, @Boundary, @TC-F-08]
+2026-12-16T08:10:26.201391 [main] END   | Scenario: Validate FAQ inputs across positive and negative cases | Status: FAILED
+2026-12-16T08:10:26.203626 [main] START | Scenario: Verify FAQ page navigation and action controls | Tags: [@FAQ, @UI, @UI, @Layout, @TC-F-09]
+2026-12-16T08:10:26.828911 [main] END   | Scenario: Verify FAQ page navigation and action controls | Status: FAILED
+2026-12-16T08:10:26.830623 [main] START | Scenario: Get list of quotes via API | Tags: [@API, @Quotes, @FAQ, @Smoke, @Positive, @TC-API-01]
+2026-12-16T08:10:27.141923 [main] END   | Scenario: Get list of quotes via API | Status: FAILED
+2026-12-16T08:10:27.144054 [main] START | Scenario: Create a new quote via POST API request | Tags: [@API, @Quotes, @FAQ, @Positive, @TC-API-02]
+2026-12-16T08:10:27.742708 [main] END   | Scenario: Create a new quote via POST API request | Status: FAILED
+2026-12-16T08:10:27.745494 [main] START | Scenario: Reject invalid quote payload with missing required fields | Tags: [@API, @Quotes, @FAQ, @Negative, @TC-API-03]
+2026-12-16T08:10:28.066037 [main] END   | Scenario: Reject invalid quote payload with missing required fields | Status: FAILED
+2026-12-16T08:10:28.078085 [main] START | Scenario: Update an existing quote via API | Tags: [@API, @Quotes, @FAQ, @Positive, @TC-API-04]
+2026-12-16T08:10:28.493033 [main] END   | Scenario: Update an existing quote via API | Status: FAILED
+2026-12-16T08:10:28.496164 [main] START | Scenario: Delete a quote via DELETE API request | Tags: [@API, @Quotes, @FAQ, @Positive, @TC-API-05]
+2026-12-16T08:10:28.784627 [main] END   | Scenario: Delete a quote via DELETE API request | Status: FAILED
+2026-12-16T08:10:28.787415 [main] START | Scenario: Handle request for non-existent quote ID | Tags: [@API, @Quotes, @FAQ, @Negative, @TC-API-06]
+2026-12-16T08:10:29.121369 [main] END   | Scenario: Handle request for non-existent quote ID | Status: FAILED
+2026-12-16T08:10:29.136708 [main] START | Scenario: Get list of FAQ items via API | Tags: [@API, @Quotes, @FAQ, @Smoke, @Positive, @TC-API-07]
+2026-12-16T08:10:29.484091 [main] END   | Scenario: Get list of FAQ items via API | Status: FAILED
+2026-12-16T08:10:29.486321 [main] START | Scenario: Create a new FAQ item via POST API request | Tags: [@API, @Quotes, @FAQ, @Positive, @TC-API-08]
+2026-12-16T08:10:29.915260 [main] END   | Scenario: Create a new FAQ item via POST API request | Status: FAILED
+2026-12-16T08:10:29.925612 [main] START | Scenario: Reject invalid FAQ payload with missing answer | Tags: [@API, @Quotes, @FAQ, @Negative, @TC-API-09]
+2026-12-16T08:10:30.174048 [main] END   | Scenario: Reject invalid FAQ payload with missing answer | Status: FAILED
+2026-12-16T08:10:30.176335 [main] START | Scenario: Delete an FAQ item via DELETE API request | Tags: [@API, @Quotes, @FAQ, @Positive, @TC-API-10]
+2026-12-16T08:10:30.433218 [main] END   | Scenario: Delete an FAQ item via DELETE API request | Status: FAILED
+2026-12-16T08:10:30.435519 [main] START | Scenario: Verify unauthorized access is rejected when token is missing | Tags: [@API, @Quotes, @FAQ, @Negative, @TC-API-11]
+2026-12-16T08:10:31.072457 [main] END   | Scenario: Verify unauthorized access is rejected when token is missing | Status: PASSED
+2026-12-16T08:10:31.075068 [main] START | Scenario: Validate API response status for various payloads | Tags: [@API, @Quotes, @FAQ, @Boundary, @TC-API-12]
+2026-12-16T08:10:31.760753 [main] END   | Scenario: Validate API response status for various payloads | Status: FAILED
+2026-12-16T08:10:31.762557 [main] START | Scenario: Validate API response status for various payloads | Tags: [@API, @Quotes, @FAQ, @Boundary, @TC-API-12]
+2026-12-16T08:10:32.650431 [main] END   | Scenario: Validate API response status for various payloads | Status: FAILED
+2026-12-16T08:10:32.652740 [main] START | Scenario: Validate API response status for various payloads | Tags: [@API, @Quotes, @FAQ, @Boundary, @TC-API-12]
+2026-12-16T08:10:33.048526 [main] END   | Scenario: Validate API response status for various payloads | Status: FAILED
+2026-12-16T08:10:33.049856 [main] START | Scenario: FAQ modulunun yoxlanilmasi | Tags: [@FAQ, @Quotes, @Smoke, @FAQ, @Smoke]
+2026-12-16T08:10:33.484890 [main] END   | Scenario: FAQ modulunun yoxlanilmasi | Status: FAILED
+2026-12-16T08:10:33.486957 [main] START | Scenario: Sitatlar modulunun yoxlanilmasi | Tags: [@FAQ, @Quotes, @Smoke, @Quotes, @Smoke]
+2026-12-16T08:10:33.993984 [main] END   | Scenario: Sitatlar modulunun yoxlanilmasi | Status: FAILED
+2026-12-16T08:10:33.996474 [main] START | Scenario: Verify Quotes section loads with existing quotes list | Tags: [@Quotes, @UI, @Smoke, @Positive, @TC-Q-01]
+2026-12-16T08:10:37.983219 [main] END   | Scenario: Verify Quotes section loads with existing quotes list | Status: FAILED
+2026-12-16T08:10:37.986236 [main] START | Scenario: Create a new quote successfully | Tags: [@Quotes, @UI, @Positive, @TC-Q-02]
+2026-12-16T08:10:48.471974 [main] END   | Scenario: Create a new quote successfully | Status: FAILED
+2026-12-16T08:10:48.484526 [main] START | Scenario: Prevent creating a quote with empty text field | Tags: [@Quotes, @UI, @Negative, @TC-Q-03]
+2026-12-16T08:10:58.981185 [main] END   | Scenario: Prevent creating a quote with empty text field | Status: FAILED
+2026-12-16T08:10:58.985645 [main] START | Scenario: Prevent creating a quote with empty author field | Tags: [@Quotes, @UI, @Negative, @TC-Q-04]
+2026-12-16T08:11:09.297872 [main] END   | Scenario: Prevent creating a quote with empty author field | Status: FAILED
+2026-12-16T08:11:09.302793 [main] START | Scenario: Edit an existing quote text and author | Tags: [@Quotes, @UI, @Positive, @TC-Q-05]
+2026-12-16T08:11:19.624488 [main] END   | Scenario: Edit an existing quote text and author | Status: FAILED
+2026-12-16T08:11:19.628803 [main] START | Scenario: Delete an existing quote | Tags: [@Quotes, @UI, @Positive, @TC-Q-06]
+2026-12-16T08:11:29.981006 [main] END   | Scenario: Delete an existing quote | Status: FAILED
+2026-12-16T08:11:29.985683 [main] START | Scenario: Search or filter quotes by keyword | Tags: [@Quotes, @UI, @Positive, @TC-Q-07]
+2026-12-16T08:11:40.440876 [main] END   | Scenario: Search or filter quotes by keyword | Status: FAILED
+2026-12-16T08:11:40.449646 [main] START | Scenario: Toggle quote active or inactive status | Tags: [@Quotes, @UI, @Positive, @TC-Q-08]
+2026-12-16T08:11:50.730581 [main] END   | Scenario: Toggle quote active or inactive status | Status: FAILED
+2026-12-16T08:11:50.735668 [main] START | Scenario: Validate quote text length boundaries | Tags: [@Quotes, @UI, @Boundary, @TC-Q-09]
+2026-12-16T08:12:01.039701 [main] END   | Scenario: Validate quote text length boundaries | Status: FAILED
+2026-12-16T08:12:01.044712 [main] START | Scenario: Validate quote text length boundaries | Tags: [@Quotes, @UI, @Boundary, @TC-Q-09]
+2026-12-16T08:12:11.327810 [main] END   | Scenario: Validate quote text length boundaries | Status: FAILED
+2026-12-16T08:12:11.333404 [main] START | Scenario: Validate quote text length boundaries | Tags: [@Quotes, @UI, @Boundary, @TC-Q-09]
+2026-12-16T08:12:21.915394 [main] END   | Scenario: Validate quote text length boundaries | Status: FAILED
+2026-12-16T08:12:21.921104 [main] START | Scenario: Verify Quotes form buttons and table columns alignment | Tags: [@Quotes, @UI, @UI, @Layout, @TC-Q-10]
+2026-12-16T08:12:32.207690 [main] END   | Scenario: Verify Quotes form buttons and table columns alignment | Status: FAILED
+2026-12-16T08:12:32.263732 [main] START | Scenario: Home page loads without login | Tags: [@UI, @Smoke, @UiSmoke, @UiSmoke, @Smoke, @UI]
+2026-12-16T08:12:32.264335 [main] END   | Scenario: Home page loads without login | Status: PASSED
+2026-12-16T08:12:32.267659 [main] START | Scenario: Admin quotes section opens | Tags: [@UI, @Smoke, @UiSmoke, @UiSmoke, @Smoke, @UI]
+2026-12-16T08:12:32.268319 [main] END   | Scenario: Admin quotes section opens | Status: PASSED
+2026-12-16T08:12:32.271783 [main] START | Scenario: Admin FAQ section opens | Tags: [@UI, @Smoke, @UiSmoke, @UiSmoke, @Smoke, @UI]
+2026-12-16T08:12:32.272596 [main] END   | Scenario: Admin FAQ section opens | Status: PASSED

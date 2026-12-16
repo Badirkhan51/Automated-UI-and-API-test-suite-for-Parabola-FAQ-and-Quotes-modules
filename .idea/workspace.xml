@@ -5,48 +5,45 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="9b386b08-2fcf-4a9a-88a1-49521a331b4f" name="Changes" comment="İnitial">
-      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/QuoteCreationValidationTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/QuoteCreationValidationTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/api/CreateFaqApiTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/api/CreateFaqApiTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/api/CreateQuoteNegativeApiTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/api/CreateQuoteNegativeApiTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/api/DeleteFaqApiTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/api/DeleteFaqApiTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/api/DeleteQuoteApiTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/api/DeleteQuoteApiTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/api/GetFaqsApiTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/api/GetFaqsApiTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/api/ParabolaApiClient.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/api/ParabolaApiClient.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/api/QuotesCrudApiTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/api/QuotesCrudApiTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/api/UpdateFaqApiTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/api/UpdateFaqApiTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/api/UpdateQuoteApiTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/api/UpdateQuoteApiTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/base/BaseHybridTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/base/BaseHybridTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/hooks/Hooks.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/hooks/Hooks.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/listeners/TestLogListener.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/listeners/TestLogListener.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/pages/FaqPage.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/pages/FaqPage.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/pages/QuotesAdminPage.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/pages/QuotesAdminPage.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/runners/CucumberTestRunner.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/runners/CucumberTestRunner.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/runners/HybridCucumberRunner.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/runners/TestRunner.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/runners/TestRunner.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/stepdefs/ApiSteps.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/stepdefs/ApiSteps.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/stepdefs/FaqSteps.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/stepdefs/FaqSteps.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/stepdefs/ParabolaSteps.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/stepdefs/ParabolaSteps.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/stepdefs/QuotesSteps.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/stepdefs/QuotesSteps.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/tests/AdditionalUiTests.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/tests/AdditionalUiTests.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/tests/BaseTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/tests/BaseTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/tests/HomePageTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/tests/HomePageTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/utilities/Driver.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/utilities/Driver.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/utilities/DriverManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/utilities/DriverManager.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/utilities/ExecutionLogger.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/utilities/ExecutionLogger.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/utilities/ScreenshotListener.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/utilities/ScreenshotListener.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/resources/features/faq_ui.feature" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/resources/features/faq_ui.feature" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/resources/features/parabola_api.feature" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/resources/features/parabola_api.feature" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/resources/features/parabola_hybrid.feature" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/resources/features/parabola_smoke.feature" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/resources/features/parabola_smoke.feature" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/resources/features/quotes_ui.feature" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/resources/features/quotes_ui.feature" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/resources/features/ui_scenarios.feature" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/resources/features/ui_scenarios.feature" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/resources/log4j2.xml" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/resources/log4j2.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/testng.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/testng.xml" beforeDir="false" afterPath="$PROJECT_DIR$/testng.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/logs/automation.log" beforeDir="false" afterPath="$PROJECT_DIR$/target/logs/automation.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/parabola-test-execution.log" beforeDir="false" afterPath="$PROJECT_DIR$/target/parabola-test-execution.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/api/CreateFaqApiTest.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/api/CreateFaqApiTest.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/api/CreateQuoteNegativeApiTest.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/api/CreateQuoteNegativeApiTest.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/api/DeleteFaqApiTest.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/api/DeleteFaqApiTest.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/api/DeleteQuoteApiTest.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/api/DeleteQuoteApiTest.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/api/GetFaqsApiTest.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/api/GetFaqsApiTest.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/api/ParabolaApiClient.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/api/ParabolaApiClient.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/api/QuotesCrudApiTest.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/api/QuotesCrudApiTest.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/api/UpdateFaqApiTest.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/api/UpdateFaqApiTest.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/api/UpdateQuoteApiTest.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/api/UpdateQuoteApiTest.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/base/BaseHybridTest.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/base/BaseHybridTest.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/features/faq_ui.feature" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/features/faq_ui.feature" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/features/parabola_api.feature" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/features/parabola_api.feature" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/features/parabola_hybrid.feature" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/features/parabola_smoke.feature" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/features/parabola_smoke.feature" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/features/quotes_ui.feature" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/features/quotes_ui.feature" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/features/ui_scenarios.feature" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/features/ui_scenarios.feature" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/hooks/Hooks.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/hooks/Hooks.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/listeners/TestLogListener.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/listeners/TestLogListener.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/log4j2.xml" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/log4j2.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/pages/FaqPage.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/pages/FaqPage.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/pages/QuotesAdminPage.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/pages/QuotesAdminPage.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/runners/CucumberTestRunner.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/runners/CucumberTestRunner.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/runners/HybridCucumberRunner.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/runners/TestRunner.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/runners/TestRunner.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/stepdefs/ApiSteps.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/stepdefs/ApiSteps.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/stepdefs/FaqSteps.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/stepdefs/FaqSteps.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/stepdefs/ParabolaSteps.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/stepdefs/ParabolaSteps.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/stepdefs/QuotesSteps.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/stepdefs/QuotesSteps.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/tests/AdditionalUiTests.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/tests/AdditionalUiTests.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/tests/BaseTest.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/tests/BaseTest.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/tests/HomePageTest.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/tests/HomePageTest.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/tests/QuoteCreationValidationTest.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/tests/QuoteCreationValidationTest.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/utilities/Driver.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/utilities/Driver.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/utilities/DriverManager.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/utilities/DriverManager.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/utilities/ScreenshotListener.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/utilities/ScreenshotListener.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/utils/ExecutionLogger.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/utils/ExecutionLogger.class" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />

@@ -60,7 +60,7 @@ Feature: Parabola Admin FAQ Module UI Automation
 
   @Positive @TC-F-07
   # TC-F-07: FAQ elementini açıb-bağlamaq (expand/collapse) və cavabı görmək
-  Scenario: Expand and collapse an FAQ item in the list
+  Scenario: Expand an FAQ item in the list to view its answer
     Given at least one FAQ item exists in the list
     When the admin toggles the FAQ item to expand details
     Then the answer text for that FAQ item should be visible
@@ -74,11 +74,11 @@ Feature: Parabola Admin FAQ Module UI Automation
     Then the FAQ creation outcome should be "<outcome>"
 
     Examples:
-      | question                        | answer                            | outcome |
-      | What is the exam duration?      | The exam lasts 90 minutes.        | success |
-      | Is calculator allowed?          | Only scientific calculator is allowed. | success |
-      |                                 | Missing question text             | error   |
-      | Missing answer question?        |                                   | error   |
+      | question                               | answer                                   | outcome |
+      | What is the exam duration?             | The exam lasts 90 minutes.               | success |
+      | Is calculator allowed?                 | Only scientific calculator is allowed.   | success |
+      |                                        | Missing question text                    | error   |
+      | Missing answer question?               |                                          | error   |
 
   @UI @Layout @TC-F-09
   # TC-F-09: FAQ URL ünvanının və Add FAQ düyməsinin yoxlanılması

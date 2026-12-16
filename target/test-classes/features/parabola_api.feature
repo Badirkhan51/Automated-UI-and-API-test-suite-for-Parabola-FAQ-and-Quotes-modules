@@ -15,7 +15,7 @@ Feature: Parabola Quotes and FAQ REST API Automation
   @Positive @TC-API-02
   # TC-API-02: POST sorğusu ilə yeni sitat yaratmaq və ID-ni yadda saxlamaq
   Scenario: Create a new quote via POST API request
-    Given a valid quote payload with text "Focus on fundamentals first." and author "Vafa Isgandar"
+    Given a valid quote payload with text "Focus on fundamentals first." and author "QA Automation Author"
     When a POST request is sent to the quotes endpoint
     Then the API response status code should be 200 or 201
     And the created quote ID should be stored for cleanup
@@ -91,7 +91,7 @@ Feature: Parabola Quotes and FAQ REST API Automation
     Then the API response status code should be "<expectedStatus>"
 
     Examples:
-      | text               | author      | expectedStatus |
-      | Valid API quote    | QA Tester   | 200,201        |
-      |                    | QA Tester   | 400,422        |
-      | Valid text only    |             | 400,422        |
+      | text            | author    | expectedStatus |
+      | Valid API quote | QA Tester | 200,201        |
+      |                 | QA Tester | 400,422        |
+      | Valid text only |           | 400,422        |
